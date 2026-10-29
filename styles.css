@@ -318,3 +318,12 @@ main.wrap>h1:first-child{margin-top:2.2rem}
 .site-foot .links a:hover{text-decoration:underline}
 .site-foot .tip{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 1.4rem}
 .site-foot .btn{min-height:44px;padding:0 16px;font-size:.95rem}
+
+/* two doors on the home page (#518 d) */
+.doors{display:grid;gap:16px}
+@media (min-width:640px){.doors{grid-template-columns:1fr 1fr}}
+.door{display:flex;flex-direction:column;gap:.6rem;padding:1.2rem;border:2px solid var(--rule-strong);color:inherit;text-decoration:none;background:var(--bg)}
+.door:hover,.door:focus-visible{background:var(--bg-2)}
+.door-k{font:800 1.7rem/1.1 var(--display)}
+.door-t{color:var(--fg-2)}
+.door-go{margin-top:auto;align-self:flex-start;padding:.45rem .8rem;background:var(--tape);color:var(--tape-ink);font:700 1rem var(--display)}
