@@ -10,18 +10,70 @@
 <meta property="og:description" content="What I own, what is on my list, and why: each pick says what it replaces, why it is worth it and who tested it. Stainless, glass, cast iron and wood against food, bought once, no subscriptions. Amazon links disclosed. No prices typed.">
 <meta name="twitter:card" content="summary">
 <meta name="author" content="Daniel Beltran">
-<meta name="theme-color" content="#F3EEE4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1B2531" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F1E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17140F" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/brand/monogram.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400&amp;display=swap"></noscript>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin-wght.woff2" crossorigin>
+<script>document.documentElement.className+=' js'</script>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="essentials.css">
 <script src="site.js" defer></script>
 <script src="essentials.js" defer></script>
 </head>
-<body>
+<body class="ess">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-kscale" viewBox="0 0 64 64"><path d="M16 30h32c0 6-6 8-16 8s-16-2-16-8z"/><rect x="9" y="38" width="46" height="16" rx="4"/><rect class="i-a" x="24" y="43" width="16" height="6" rx="1.5"/></symbol>
+<symbol id="i-pscale" viewBox="0 0 64 64"><rect x="13" y="16" width="38" height="34" rx="7"/><rect class="i-a" x="21" y="22" width="22" height="9" rx="2"/><path d="M22 42h20"/></symbol>
+<symbol id="i-bscale" viewBox="0 0 64 64"><rect x="11" y="11" width="42" height="42" rx="9"/><rect class="i-a" x="21" y="17" width="22" height="9" rx="2"/><rect x="19" y="33" width="11" height="12" rx="3"/><rect x="34" y="33" width="11" height="12" rx="3"/></symbol>
+<symbol id="i-pan" viewBox="0 0 64 64"><path d="M7 27h36v15a7 7 0 0 1-7 7H14a7 7 0 0 1-7-7z"/><path class="i-a" d="M43 32h15"/><path d="M16 21c0-3 3-3 3-6M26 21c0-3 3-3 3-6"/></symbol>
+<symbol id="i-pot" viewBox="0 0 64 64"><path d="M10 30h44v15a8 8 0 0 1-8 8H18a8 8 0 0 1-8-8z"/><path d="M12 30c0-8 8-12 20-12s20 4 20 12"/><path class="i-a" d="M29 18v-5h6v5"/><path d="M10 36H5M54 36h5"/></symbol>
+<symbol id="i-container" viewBox="0 0 64 64"><rect x="9" y="20" width="46" height="9" rx="3"/><path d="M13 29h38l-2 20a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4z"/><path class="i-a" d="M25 24.5h14"/></symbol>
+<symbol id="i-board" viewBox="0 0 64 64"><rect x="8" y="15" width="48" height="34" rx="7"/><circle class="i-a" cx="46" cy="25" r="3.5"/><path d="M16 33h22M16 40h14"/></symbol>
+<symbol id="i-knife" viewBox="0 0 64 64"><path d="M46 26H22C14 26 8 30 6 34c4 6 10 8 18 8h22z"/><rect class="i-a" x="46" y="28" width="13" height="12" rx="3"/></symbol>
+<symbol id="i-thermo" viewBox="0 0 64 64"><rect x="21" y="7" width="22" height="26" rx="6"/><rect class="i-a" x="26" y="12" width="12" height="8" rx="2"/><path d="M32 33v22"/><path d="M28 27h8"/></symbol>
+<symbol id="i-processor" viewBox="0 0 64 64"><rect x="12" y="42" width="40" height="13" rx="4"/><path d="M17 42l-2-23h34l-2 23"/><rect x="19" y="11" width="26" height="8" rx="3"/><path class="i-a" d="M25 32h14"/></symbol>
+<symbol id="i-airfryer" viewBox="0 0 64 64"><rect x="11" y="9" width="42" height="46" rx="11"/><circle cx="32" cy="21" r="4.5"/><rect class="i-a" x="23" y="36" width="18" height="10" rx="4"/></symbol>
+<symbol id="i-mill" viewBox="0 0 64 64"><rect x="20" y="26" width="24" height="27" rx="4"/><rect x="17" y="17" width="30" height="9" rx="3"/><path class="i-a" d="M26 37h12M29 44h6"/></symbol>
+<symbol id="i-towel" viewBox="0 0 64 64"><rect x="9" y="15" width="46" height="34" rx="4"/><path class="i-a" d="M9 26h46M9 38h46"/></symbol>
+<symbol id="i-peeler" viewBox="0 0 64 64"><rect x="27" y="36" width="10" height="21" rx="5"/><path d="M32 36L20 11M32 36L44 11"/><path d="M18 11h28"/><path class="i-a" d="M27 19h10"/></symbol>
+<symbol id="i-grater" viewBox="0 0 64 64"><path d="M21 11h22l9 42H12z"/><path d="M26 11c0-6 12-6 12 0"/><path class="i-a" d="M24 24h1M32 24h1M40 24h1M22 33h1M32 33h1M42 33h1M20 43h1M32 43h1M44 43h1" stroke-width="4"/></symbol>
+<symbol id="i-whisk" viewBox="0 0 64 64"><ellipse cx="32" cy="22" rx="13" ry="16"/><ellipse class="i-a" cx="32" cy="22" rx="5" ry="16"/><rect x="28" y="38" width="8" height="18" rx="4"/></symbol>
+<symbol id="i-brush" viewBox="0 0 64 64"><rect x="20" y="8" width="24" height="17" rx="3"/><path d="M27 13v7M32 13v7M37 13v7"/><path class="i-a" d="M23 25h18v6H23z"/><path d="M28 31h8l-1 22a3 3 0 0 1-6 0z"/></symbol>
+<symbol id="i-press" viewBox="0 0 64 64"><rect x="9" y="40" width="46" height="9" rx="4.5"/><path d="M32 40V22"/><rect class="i-a" x="15" y="13" width="34" height="9" rx="4.5"/></symbol>
+<symbol id="i-salt" viewBox="0 0 64 64"><path d="M22 27h20l2 26H20z"/><path d="M22 27c0-8 4-12 10-12s10 4 10 12"/><path class="i-a" d="M29 21h1M35 21h1M32 25h1" stroke-width="3.5"/></symbol>
+<symbol id="i-pump" viewBox="0 0 64 64"><rect x="17" y="26" width="30" height="28" rx="7"/><rect x="28" y="18" width="8" height="8"/><path d="M30 18v-7h11v4"/><rect class="i-a" x="24" y="35" width="16" height="10" rx="2"/></symbol>
+<symbol id="i-filter" viewBox="0 0 64 64"><rect x="15" y="8" width="34" height="46" rx="9"/><path class="i-a" d="M15 29c6-4 10 4 17 0s11 4 17 0"/><path d="M26 54v3M38 54v3"/></symbol>
+<symbol id="i-kettle" viewBox="0 0 64 64"><path d="M12 36c0-9 7-15 17-15s17 6 17 15v9a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4z"/><path d="M46 30l11-8"/><path class="i-a" d="M22 21c0-9 14-9 14 0"/></symbol>
+<symbol id="i-fpress" viewBox="0 0 64 64"><rect x="15" y="19" width="27" height="35" rx="4"/><path d="M28 19V8M23 8h10"/><path d="M42 26h6a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-6"/><path class="i-a" d="M15 31h27"/></symbol>
+<symbol id="i-hgrinder" viewBox="0 0 64 64"><rect x="21" y="25" width="22" height="26" rx="3"/><path d="M32 25V14h16"/><circle class="i-a" cx="50" cy="14" r="3.5"/><path d="M18 51h28"/></symbol>
+<symbol id="i-shower" viewBox="0 0 64 64"><path d="M12 30c0-10 8-15 18-15s18 5 18 15z"/><path d="M30 15V8h20"/><path class="i-a" d="M20 38v7M30 38v10M40 38v7"/></symbol>
+<symbol id="i-bottle" viewBox="0 0 64 64"><rect x="25" y="7" width="14" height="7" rx="2"/><path d="M24 14h16l3 7v31a4 4 0 0 1-4 4H25a4 4 0 0 1-4-4V21z"/><path class="i-a" d="M21 31h22"/></symbol>
+<symbol id="i-shoe" viewBox="0 0 64 64"><path d="M6 46V26a3 3 0 0 1 3-3h11l4-6h6l2 7c3 6 9 8 16 10 7 2 11 5 11 12z"/><path class="i-a" d="M6 52h53"/></symbol>
+<symbol id="i-mat" viewBox="0 0 64 64"><path d="M18 20h28a14 14 0 0 1 0 28H18"/><circle cx="18" cy="34" r="14"/><circle class="i-a" cx="18" cy="34" r="6"/></symbol>
+<symbol id="i-balls" viewBox="0 0 64 64"><circle cx="25" cy="39" r="13"/><circle class="i-a" cx="43" cy="24" r="10"/><path d="M15 35c5 3 14 3 19 0"/></symbol>
+<symbol id="i-tracker" viewBox="0 0 64 64"><rect x="19" y="18" width="26" height="28" rx="9"/><path d="M24 18l2-10h12l2 10M24 46l2 10h12l2-10"/><circle class="i-a" cx="32" cy="32" r="4"/></symbol>
+<symbol id="i-sock" viewBox="0 0 64 64"><path d="M22 8h19v26l12 8c4 3 3 12-5 12H24c-6 0-9-3-9-8s3-7 7-9z"/><path class="i-a" d="M22 15h19"/></symbol>
+<symbol id="i-mattress" viewBox="0 0 64 64"><rect x="8" y="26" width="48" height="18" rx="5"/><path class="i-a" d="M20 26v18M32 26v18M44 26v18"/><path d="M12 44v8M52 44v8"/></symbol>
+<symbol id="i-bedframe" viewBox="0 0 64 64"><path d="M10 12v44M54 36v20M10 36h44"/><rect class="i-a" x="14" y="26" width="36" height="10" rx="3"/><path d="M10 48h44"/></symbol>
+<symbol id="i-pillow" viewBox="0 0 64 64"><path d="M9 22c15-7 31-7 46 0 3 10 3 14 0 21-15 7-31 7-46 0-3-7-3-11 0-21z"/><path class="i-a" d="M22 33h20"/></symbol>
+<symbol id="i-nlight" viewBox="0 0 64 64"><circle class="i-a" cx="32" cy="24" r="10"/><rect x="21" y="37" width="22" height="13" rx="4"/><path d="M27 50v6M37 50v6M32 7v4M13 24h4M47 24h4"/></symbol>
+<symbol id="i-curtains" viewBox="0 0 64 64"><path d="M8 11h48"/><path d="M12 11v41c3-3 7-3 11 0V11M41 11v41c3-3 7-3 11 0V11"/><path class="i-a" d="M17 16v30M46 16v30"/></symbol>
+<symbol id="i-earplug" viewBox="0 0 64 64"><circle cx="22" cy="21" r="10"/><rect x="18" y="29" width="8" height="24" rx="4"/><circle class="i-a" cx="45" cy="28" r="8"/><rect class="i-a" x="41" y="34" width="8" height="19" rx="4"/></symbol>
+<symbol id="i-purifier" viewBox="0 0 64 64"><rect x="17" y="7" width="30" height="49" rx="9"/><path class="i-a" d="M24 19h16M24 26h16M24 33h16"/><path d="M26 47h12"/></symbol>
+<symbol id="i-mop" viewBox="0 0 64 64"><rect x="24" y="16" width="16" height="29" rx="5"/><path d="M32 16V8h9"/><rect class="i-a" x="28" y="22" width="8" height="12" rx="2.5"/><path d="M32 45v3"/><rect x="11" y="48" width="42" height="9" rx="4.5"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 64 64"><rect x="11" y="11" width="42" height="42" rx="11"/><path class="i-a" d="M32 19c6 8 9 12 9 16a9 9 0 0 1-18 0c0-4 3-8 9-16z"/></symbol>
+<symbol id="i-rack" viewBox="0 0 64 64"><path d="M14 12v44M50 12v44M14 22h36M14 34h36M14 46h36"/><path class="i-a" d="M9 56h10M45 56h10"/></symbol>
+<symbol id="i-tube" viewBox="0 0 64 64"><path d="M20 9h24l-3 36H23z"/><rect class="i-a" x="24" y="45" width="16" height="11" rx="2"/><circle cx="32" cy="27" r="5"/></symbol>
+<symbol id="i-ttube" viewBox="0 0 64 64"><path d="M9 24h31l9 5v6l-9 5H9z"/><path d="M9 24v16"/><rect class="i-a" x="49" y="27" width="8" height="10" rx="2"/></symbol>
+<symbol id="i-tbrush" viewBox="0 0 64 64"><circle class="i-a" cx="32" cy="11" r="7"/><rect x="29" y="17" width="6" height="9"/><rect x="24" y="26" width="16" height="30" rx="8"/><circle cx="32" cy="37" r="2.5"/></symbol>
+<symbol id="i-flosser" viewBox="0 0 64 64"><rect x="12" y="24" width="30" height="31" rx="7"/><path class="i-a" d="M12 38h30"/><path d="M42 33h9a5 5 0 0 0 5-5V19"/></symbol>
+<symbol id="i-jar" viewBox="0 0 64 64"><rect x="12" y="17" width="40" height="11" rx="3"/><path d="M14 28h36v22a5 5 0 0 1-5 5H19a5 5 0 0 1-5-5z"/><path class="i-a" d="M23 40h18"/></symbol>
+<symbol id="i-dropper" viewBox="0 0 64 64"><rect x="19" y="27" width="26" height="28" rx="7"/><rect x="27" y="19" width="10" height="8"/><path class="i-a" d="M28 19v-6a4 4 0 0 1 8 0v6"/></symbol>
+<symbol id="i-trimmer" viewBox="0 0 64 64"><rect x="23" y="14" width="18" height="42" rx="7"/><path d="M23 14V8h18v6M27 8V5M32 8V5M37 8V5"/><circle class="i-a" cx="32" cy="31" r="3.5"/></symbol>
+<symbol id="i-stick" viewBox="0 0 64 64"><rect x="19" y="27" width="26" height="28" rx="4"/><path class="i-a" d="M22 27c0-11 20-11 20 0"/><path d="M19 47h26"/></symbol>
+<symbol id="i-chair" viewBox="0 0 64 64"><rect class="i-a" x="15" y="31" width="34" height="8" rx="4"/><path d="M20 31V13a6 6 0 0 1 6-6h12a6 6 0 0 1 6 6v18"/><path d="M32 39v11M17 53h30M22 53v4M42 53v4"/></symbol>
+<symbol id="i-notebook" viewBox="0 0 64 64"><rect x="13" y="7" width="38" height="50" rx="4"/><path d="M22 7v50"/><path class="i-a" d="M44 7v50"/><path d="M28 19h10M28 27h10"/></symbol>
+</defs></svg>
 <header class="site-head">
   <div class="wrap bar">
     <a class="brand" href="index.html">
@@ -40,36 +92,42 @@
 
 <main class="wrap">
   <h1>The essentials</h1>
+  <p class="lede">What I own and why. Buy once, not over and over. Stainless, glass, cast iron and wood against food; never heat food in plastic. No subscriptions.</p>
   <p class="affil"><strong>As an Amazon Associate I earn from qualifying purchases.</strong> Every product link on this page is an affiliate link. It costs you nothing extra.</p>
-  <p class="lede">What I own and why. Buy once, not over and over. Stainless, glass, cast iron and wood against food; never heat food in plastic. Evidence over hype. No subscriptions, no status items, one big appliance at a time.</p>
   <p class="notice">This site is general information from research and my own experience, not medical advice and not from a licensed health professional; check with your doctor before acting on it.</p>
+  <a class="howlink" href="#how">How I pick</a>
 
-  <section class="why-page" id="why">
-    <h2>Why this page exists</h2>
-    <p>Most &ldquo;must-have&rdquo; lists online sell you things you do not need. This page is the other way round: a short list of things that fix a real problem, that I use every week, and that are safe to put food and water through. Some I own. Some I have chosen but not bought yet. They are marked differently, so you know which reviews are mine and which are borrowed.</p>
-    <h3>The filter, in four lines</h3>
-    <ol class="filter-list">
-      <li><span><strong>Need.</strong> Nothing I own already does the job, and I will use it every week.</span></li>
-      <li><span><strong>Health.</strong> Nothing plastic or coated touches hot food, water, oil or coffee, when a glass, stainless, cast-iron or ceramic version exists at a fair price.</span></li>
-      <li><span><strong>Proof.</strong> A side-by-side tester picked it, it is sold in Canada, and the warranty works here without a subscription.</span></li>
-      <li><span><strong>Then four numbers.</strong> How long it lasts, the minutes a week it costs me, the dollars a year to run it, and last of all, how it looks.</span></li>
-    </ol>
-    <p>Fail one of the first three and it is not on this page, whatever the price. One honest limit: I wrote this filter after I had already bought a lot of this, so not every card has a tester behind it. The card says which.</p>
-    <h3>How to read a card</h3>
-    <ul class="legend">
-      <li><strong>Replaces</strong> and <strong>Worth it because</strong>: what the thing stands in for or fixes, and the one-line reason.</li>
-      <li><span class="own">I own this</span> <span class="notyet">On my list</span> Owned and in use, or chosen from the tests but not bought yet. A pick with neither mark is one a tester named that I do not own.</li>
-      <li><strong>Picks</strong>: the one I would buy is shown. Where my research names more than one pick for an item, the others are one tap away under three labels: <strong>Best</strong> (best performance at any price), <strong>Best value</strong>, and <strong>Cheapest that passes the filter</strong> (it still passes the health line). No research, no extra tier.</li>
-      <li><strong>Tested by</strong>: someone compared it side by side with others. <strong>Named by</strong>: people recommend it but nobody tested it against the rest. No line: my own call.</li>
-      <li><strong>Numbers</strong>: minutes or money only when I have a real figure. If it is my estimate it says <span class="est">estimate</span> and the working is at the bottom of the page. Most cards have none. I would rather show nothing than make one up.</li>
-      <li><strong>Prices</strong>: none are typed here on purpose. The link shows the current one.</li>
+  <section class="top" id="top5" aria-labelledby="top5-h">
+    <div class="sec-h"><h2 id="top5-h">My 5 most used</h2></div>
+    <p class="sub">The ones I touch every day.</p>
+    <ul class="rail">
+      <li><div class="card"><button class="open" type="button" data-open="kitchen-scale-1-g" aria-haspopup="dialog">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-kscale"/></svg></span>
+        <span class="nm">Kitchen scale, 1&nbsp;g</span>
+        <span class="ln">Weighs every meal I eat</span>
+      </button></div></li>
+      <li><div class="card"><button class="open" type="button" data-open="stainless-skillet-and-core-pots" aria-haspopup="dialog">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pan"/></svg></span>
+        <span class="nm">Stainless skillet and core pots</span>
+        <span class="ln">The pan I use every day</span>
+      </button></div></li>
+      <li><div class="card"><button class="open" type="button" data-open="instant-read-thermometer" aria-haspopup="dialog">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-thermo"/></svg></span>
+        <span class="nm">Instant-read thermometer</span>
+        <span class="ln">Checks every piece of meat</span>
+      </button></div></li>
+      <li><div class="card"><button class="open" type="button" data-open="water-filter" aria-haspopup="dialog">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-filter"/></svg></span>
+        <span class="nm">Water filter</span>
+        <span class="ln">The only water in my bottles</span>
+      </button></div></li>
+      <li><div class="card"><button class="open" type="button" data-open="body-composition-scale" aria-haspopup="dialog">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bscale"/></svg></span>
+        <span class="nm">Body-composition scale</span>
+        <span class="ln">Trend weight every morning</span>
+      </button></div></li>
     </ul>
   </section>
-
-  <figure class="plate measure">
-    <img src="assets/plates/kits.webp" width="1264" height="848" loading="lazy" alt="Eight objects laid out on paper: a steel water bottle, a kitchen scale, a tongue scraper, a sleep mask, wired earbuds, a plain notebook, a folded resistance band and a steel clip.">
-    <figcaption>The cheapest things change the most. The scale is the single highest-leverage object in the kitchen.</figcaption>
-  </figure>
 
   <p class="jump">Jump to: <a href="#kitchen">Kitchen</a> · <a href="#water">Water and coffee</a> · <a href="#training">Training</a> · <a href="#sleep">Sleep</a> · <a href="#home">Home</a> · <a href="#care">Body care</a> · <a href="#desk">Desk and writing</a></p>
 
@@ -103,21 +161,31 @@
 
   <!-- TIERS (decided): three labels at most, in this order: Best (best performance at any price) / Best value / Cheapest that passes the filter
        (the cheapest that still passes the health line). A tier is shown only where research names more than one pick for that item;
-       everywhere else there is one pick and no empty tier. The default view is one recommended pick per card (the first list);
-       the other tiers sit in the details element under it, one tap away, to limit choice overload. -->
+       everywhere else there is one pick and no empty tier. The card shows the item; its sheet holds the recommended pick first and the
+       other tiers in the details element under it. Photos: drop assets/products/<card id>.webp in and rebuild; until then a drawn icon. -->
   <div id="list">
 
   <section class="group" id="kitchen" data-area="kitchen">
-    <h2>Kitchen</h2>
-    <p class="measure">I cook from whole ingredients, so the kitchen is the biggest group. The rule for anything that touches food: stainless, cast iron, enamel, glass or wood. No non-stick, no plastic that gets heated.</p>
+    <div class="sec-h"><h2>Kitchen</h2><span class="gn">20</span></div>
+    <p class="gi">The rule for anything that touches food: stainless, cast iron, enamel, glass or wood.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="kitchen-scale-1-g" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Kitchen scale, 1 g</h3>
+    <div class="grid">
+  <article class="card" id="kitchen-scale-1-g" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="kitchen-scale-1-g" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-kscale"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Kitchen scale, 1&nbsp;g</span>
+      <span class="ln">Replaces measuring cups</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=My+Weigh+KD-8000+kitchen+scale&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-kitchen-scale-1-g" aria-labelledby="t-kitchen-scale-1-g">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-kscale"/></svg></span>
+        <div class="sheet-t"><h3 id="t-kitchen-scale-1-g">Kitchen scale, 1&nbsp;g</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Measuring cups and eyeballed portions.</p>
         <p class="worth"><span class="k">Worth it because</span> A cup of flour changes every time you scoop it. A gram does not.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=My+Weigh+KD-8000+kitchen+scale&amp;tag=danielbeltr0b-20" rel="sponsored noopener">My Weigh KD-8000</a> <span class="own">I own this</span><br>Same 1 g accuracy as the shootout winners. It weighs every meal I eat.</li>
@@ -135,14 +203,24 @@
           <div><dt>How I choose</dt><dd>Every scale that wins a shootout reads to one gram, so replacing a working one is a sideways move.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="pocket-scale-0-1-g" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Pocket scale, 0.1 g</h3>
+    </dialog>
+  </article>
+  <article class="card" id="pocket-scale-0-1-g" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="pocket-scale-0-1-g" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pscale"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Pocket scale, 0.1&nbsp;g</span>
+      <span class="ln">For yeast, xanthan and brine salt</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=KitchenTour+EG-5001+0.1g+pocket+scale&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-pocket-scale-0-1-g" aria-labelledby="t-pocket-scale-0-1-g">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pscale"/></svg></span>
+        <div class="sheet-t"><h3 id="t-pocket-scale-0-1-g">Pocket scale, 0.1&nbsp;g</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Guessing tiny amounts: yeast, xanthan gum, salt for a brine.</p>
         <p class="worth"><span class="k">Worth it because</span> The big scale cannot read half a gram, and a recipe that needs 0.5 g of yeast goes wrong by eye.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=KitchenTour+EG-5001+0.1g+pocket+scale&amp;tag=danielbeltr0b-20" rel="sponsored noopener">KitchenTour EG-5001</a> <span class="notyet">On my list</span><br>For the 0.5 g of yeast or xanthan a recipe needs. Fallback: Smart Weigh SWS1KG.</li>
@@ -153,14 +231,24 @@
           <div><dt>How I choose</dt><dd>No cheap scale does 8 kg and 0.1 g, so the answer is a second, small scale. The listing must show 0.1 g readability, 300 to 500 g capacity, a tare button and a calibration weight. Cheap pocket scales drift; check monthly.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="cast-iron-skillet" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Cast-iron skillet</h3>
+    </dialog>
+  </article>
+  <article class="card" id="cast-iron-skillet" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="cast-iron-skillet" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pan"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Cast-iron skillet</span>
+      <span class="ln">Replaces a non-stick pan</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Lodge+Chef+Collection+12+inch+cast+iron+skillet&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-cast-iron-skillet" aria-labelledby="t-cast-iron-skillet">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pan"/></svg></span>
+        <div class="sheet-t"><h3 id="t-cast-iron-skillet">Cast-iron skillet</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A non-stick pan.</p>
         <p class="worth"><span class="k">Worth it because</span> No coating to flake into food, it lasts decades, and one pan does eggs, smash burgers, cornbread and charred vegetables.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Lodge+Chef+Collection+12+inch+cast+iron+skillet&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Lodge Chef Collection 12-inch skillet</a> <span class="notyet">On my list</span><br>Next on my list.</li>
@@ -178,14 +266,24 @@
           <div><dt>How I choose</dt><dd>Cast iron or stainless against food. No non-stick coatings and no titanium non-stick either.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="stainless-skillet-and-core-pots" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Stainless skillet and core pots</h3>
+    </dialog>
+  </article>
+  <article class="card" id="stainless-skillet-and-core-pots" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="stainless-skillet-and-core-pots" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pan"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Stainless skillet and core pots</span>
+      <span class="ln">Replaces non-stick pans</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=12+inch+stainless+steel+skillet&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-stainless-skillet-and-core-pots" aria-labelledby="t-stainless-skillet-and-core-pots">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pan"/></svg></span>
+        <div class="sheet-t"><h3 id="t-stainless-skillet-and-core-pots">Stainless skillet and core pots</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Non-stick pans.</p>
         <p class="worth"><span class="k">Worth it because</span> It is the pan I use every day, and there is no coating on it to flake into the food.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=12+inch+stainless+steel+skillet&amp;tag=danielbeltr0b-20" rel="sponsored noopener">12-inch stainless skillet</a> <span class="own">I own this</span><br>The one I reach for daily; the brand of mine is not worth repeating, any good stainless skillet does the job.</li>
@@ -195,14 +293,24 @@
           <div><dt>How I choose</dt><dd>One stainless skillet, a 2-quart saucepan, a 4-to-6-quart pot and an 8-quart stock pot cover everything I cook.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="dutch-oven" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Dutch oven</h3>
+    </dialog>
+  </article>
+  <article class="card" id="dutch-oven" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="dutch-oven" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pot"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Dutch oven</span>
+      <span class="ln">Bread, braises, soups, batch cooking</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=enameled+cast+iron+dutch+oven+7+quart&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-dutch-oven" aria-labelledby="t-dutch-oven">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pot"/></svg></span>
+        <div class="sheet-t"><h3 id="t-dutch-oven">Dutch oven</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> The upside-down metal bowl I bake sourdough under.</p>
         <p class="worth"><span class="k">Worth it because</span> One pot handles bread at 475 °F, braises, soups and a batch for three.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=enameled+cast+iron+dutch+oven+7+quart&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Enameled cast-iron Dutch oven, 7 quart</a> <span class="notyet">On my list</span><br>Braises, soups, bread, batch cooking for three.</li>
@@ -220,14 +328,24 @@
           <div><dt>How I choose</dt><dd>Enameled cast iron, about 7 quarts, with a lid and knob that take 475 °F for bread. The status brand is not the requirement.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="glass-food-storage" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Glass food storage</h3>
+    </dialog>
+  </article>
+  <article class="card" id="glass-food-storage" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="glass-food-storage" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-container"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Glass food storage</span>
+      <span class="ln">Replaces plastic tubs</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=KICHLY+glass+food+storage+containers+9+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-glass-food-storage" aria-labelledby="t-glass-food-storage">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-container"/></svg></span>
+        <div class="sheet-t"><h3 id="t-glass-food-storage">Glass food storage</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Plastic tubs with lids that stop sealing.</p>
         <p class="worth"><span class="k">Worth it because</span> Oven-safe glass means leftovers are never reheated in plastic.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=KICHLY+glass+food+storage+containers+9+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">KICHLY glass containers, 9-pack</a> <span class="notyet">On my list</span><br>I have not checked the box size against the 1.1 to 1.2 L I want.</li>
@@ -244,14 +362,24 @@
           <div><dt>How I choose</dt><dd>Glass for the fridge and reheating, stainless for carrying. Never heat food in plastic; reheat with the lid off. Count what the house has and buy only the shortfall.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="cutting-board" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Cutting board</h3>
+    </dialog>
+  </article>
+  <article class="card" id="cutting-board" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="cutting-board" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-board"/></svg><span class="badges"><span class="bd">On my list</span><span class="bd win">Tested winner</span></span></span>
+      <span class="nm">Cutting board</span>
+      <span class="ln">Replaces plastic boards</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Teakhaus+cutting+board&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-cutting-board" aria-labelledby="t-cutting-board">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-board"/></svg></span>
+        <div class="sheet-t"><h3 id="t-cutting-board">Cutting board</h3><span class="bd">On my list</span><span class="bd win">Tested winner</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Plastic boards.</p>
         <p class="worth"><span class="k">Worth it because</span> Wood is easy on a knife edge and keeps plastic out of what I cut.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Teakhaus+cutting+board&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Teakhaus cutting board</a> <span class="notyet">On my list</span><br>I already own a big hardwood board; this would be the second, smaller one for raw meat.</li>
@@ -262,14 +390,24 @@
           <div><dt>How I choose</dt><dd>Wood only. No plastic, TPU, composite, glass or bamboo. Raw meat gets its own smaller hardwood board; wash hot, dry standing.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="knife-sharpening" data-area="kitchen" data-own="both">
-      <div class="cat-a">
-        <h3>Knife sharpening</h3>
+    </dialog>
+  </article>
+  <article class="card" id="knife-sharpening" data-area="kitchen" data-own="both">
+    <button class="open" type="button" data-open="knife-sharpening" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-knife"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Knife sharpening</span>
+      <span class="ln">Replaces buying new knives</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=CWOVRS+diamond+sharpening+stone+240+2000&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-knife-sharpening" aria-labelledby="t-knife-sharpening">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-knife"/></svg></span>
+        <div class="sheet-t"><h3 id="t-knife-sharpening">Knife sharpening</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Buying new knives.</p>
         <p class="worth"><span class="k">Worth it because</span> All three of my knives were blunt. Sharpening fixed them, so I did not buy a knife.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=CWOVRS+diamond+sharpening+stone+240+2000&amp;tag=danielbeltr0b-20" rel="sponsored noopener">CWOVRS diamond sharpening plates, 240 to 2000</a> <span class="own">I own this</span><br>All three of my knives were blunt until these. Bought once.</li>
@@ -287,14 +425,24 @@
           <div><dt>How I choose</dt><dd>Do not buy a knife, a knife block or a set. The edge, not the knife, is the variable. Sharpen about every three months; check the edge first.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="instant-read-thermometer" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Instant-read thermometer</h3>
+    </dialog>
+  </article>
+  <article class="card" id="instant-read-thermometer" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="instant-read-thermometer" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-thermo"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Instant-read thermometer</span>
+      <span class="ln">Replaces guessing doneness</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=ThermoWorks+ThermoPop+2&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-instant-read-thermometer" aria-labelledby="t-instant-read-thermometer">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-thermo"/></svg></span>
+        <div class="sheet-t"><h3 id="t-instant-read-thermometer">Instant-read thermometer</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Cutting into meat to check it, and guessing doneness.</p>
         <p class="worth"><span class="k">Worth it because</span> One reading tells you when it is done, so you stop guessing and stop overcooking.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=ThermoWorks+ThermoPop+2&amp;tag=danielbeltr0b-20" rel="sponsored noopener">ThermoWorks ThermoPop 2</a> <span class="own">I own this</span><br>Best-value instant-read; I check every piece of meat with it.</li>
@@ -311,14 +459,24 @@
           <div><dt>How I choose</dt><dd>Three cooks I trust name an instant-read. One is enough.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="food-processor" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Food processor</h3>
+    </dialog>
+  </article>
+  <article class="card" id="food-processor" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="food-processor" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-processor"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Food processor</span>
+      <span class="ln">Replaces chopping by hand</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Cuisinart+Elemental+11-Cup+Food+Processor+FP-11SSVEC&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-food-processor" aria-labelledby="t-food-processor">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-processor"/></svg></span>
+        <div class="sheet-t"><h3 id="t-food-processor">Food processor</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Chopping, grating and slicing by hand, and a blender that could not do oat flour or hummus.</p>
         <p class="worth"><span class="k">Worth it because</span> Cooking in bulk twice a week for three people means a lot of dicing and grating. The processor does that labour.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Cuisinart+Elemental+11-Cup+Food+Processor+FP-11SSVEC&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Cuisinart Elemental 11-Cup FP-11SSVEC</a> <span class="own">I own this</span><br>Chops four cups at a time, 550 W, adjustable slicing disc. Does the oat flour and the hummus too, so I own no blender worth linking.</li>
@@ -330,14 +488,24 @@
           <div><dt>How I choose</dt><dd>No plastic-free home processor exists. Hand wash, pulse rather than run, never hot food, replace the bowl when it clouds.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="air-fryer" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Air fryer</h3>
+    </dialog>
+  </article>
+  <article class="card" id="air-fryer" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="air-fryer" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-airfryer"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Air fryer</span>
+      <span class="ln">Replaces a toaster oven</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Typhur+Dome+2+air+fryer&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-air-fryer" aria-labelledby="t-air-fryer">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-airfryer"/></svg></span>
+        <div class="sheet-t"><h3 id="t-air-fryer">Air fryer</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A separate toaster oven.</p>
         <p class="worth"><span class="k">Worth it because</span> It is the one I already have. Replace it only when it dies.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span>The one you already own<br>Mine does the toaster-oven job as well. I will not link a model I have not tested.</li>
@@ -354,14 +522,24 @@
           <div><dt>How I choose</dt><dd>Judge the next one by how much of the cooking surface is coated. Glass models sold as non-toxic still cook on a coated plate. Replace only when the current one dies.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="spice-and-flax-grinder" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Spice and flax grinder</h3>
+    </dialog>
+  </article>
+  <article class="card" id="spice-and-flax-grinder" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="spice-and-flax-grinder" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mill"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Spice and flax grinder</span>
+      <span class="ln">Replaces stale ground flax and spices</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=DR+MILLS+DM-7441+spice+grinder+stainless&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-spice-and-flax-grinder" aria-labelledby="t-spice-and-flax-grinder">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mill"/></svg></span>
+        <div class="sheet-t"><h3 id="t-spice-and-flax-grinder">Spice and flax grinder</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Ground flax and ground spices that go stale in the bag.</p>
         <p class="worth"><span class="k">Worth it because</span> Whole flax keeps for about a year. Ground flax oxidises within weeks. A grinder turns a daily food back into a fresh one.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=DR+MILLS+DM-7441+spice+grinder+stainless&amp;tag=danielbeltr0b-20" rel="sponsored noopener">DR MILLS DM-7441</a> <span class="notyet">On my list</span><br>Stainless blade and cup. Fresh flax every day instead of oxidised flax from a bag.</li>
@@ -371,14 +549,24 @@
           <div><dt>How I choose</dt><dd>Stainless blade and cup so food touches steel, not plastic. Clean it with a spoonful of dry rice. The second-bowl versions are not worth it.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="kitchen-towels" data-area="kitchen" data-own="list">
-      <div class="cat-a">
-        <h3>Kitchen towels</h3>
+    </dialog>
+  </article>
+  <article class="card" id="kitchen-towels" data-area="kitchen" data-own="list">
+    <button class="open" type="button" data-open="kitchen-towels" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-towel"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Kitchen towels</span>
+      <span class="ln">Replaces oven mitts</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=100%25+cotton+bar+mop+kitchen+towels+12+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-kitchen-towels" aria-labelledby="t-kitchen-towels">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-towel"/></svg></span>
+        <div class="sheet-t"><h3 id="t-kitchen-towels">Kitchen towels</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Oven mitts.</p>
         <p class="worth"><span class="k">Worth it because</span> Cotton towels wash hot and double as pot holders (dry ones only). I run short of them.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=100%25+cotton+bar+mop+kitchen+towels+12+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Cotton bar-mop kitchen towels, 12-pack</a> <span class="notyet">On my list</span><br>I need more of them, which is the whole review.</li>
@@ -389,14 +577,24 @@
           <div><dt>How I choose</dt><dd>100% cotton bar-mop towels. No polyester. They double as oven mitts.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="peeler" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Peeler</h3>
+    </dialog>
+  </article>
+  <article class="card" id="peeler" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="peeler" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-peeler"/></svg><span class="badges"><span class="bd is-own">I own this</span><span class="bd win">Tested winner</span></span></span>
+      <span class="nm">Peeler</span>
+      <span class="ln">Replaces a blunt peeler</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=OXO+Good+Grips+Y+peeler&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-peeler" aria-labelledby="t-peeler">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-peeler"/></svg></span>
+        <div class="sheet-t"><h3 id="t-peeler">Peeler</h3><span class="bd is-own">I own this</span><span class="bd win">Tested winner</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A blunt, awkward peeler.</p>
         <p class="worth"><span class="k">Worth it because</span> It is cheap and the Y shape is what the test picked.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=OXO+Good+Grips+Y+peeler&amp;tag=danielbeltr0b-20" rel="sponsored noopener">OXO Good Grips Y-peeler</a> <span class="own">I own this</span><br>The Y-shape pick of a nine-peeler test.</li>
@@ -407,14 +605,24 @@
           <div><dt>How I choose</dt><dd>Pick from a test, not from looks.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="zester-and-grater" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Zester and grater</h3>
+    </dialog>
+  </article>
+  <article class="card" id="zester-and-grater" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="zester-and-grater" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-grater"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Zester and grater</span>
+      <span class="ln">Zest, garlic, ginger, hard cheese</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Microplane+Premium+Classic+Zester+Grater+black&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-zester-and-grater" aria-labelledby="t-zester-and-grater">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-grater"/></svg></span>
+        <div class="sheet-t"><h3 id="t-zester-and-grater">Zester and grater</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Fine grating a box grater cannot do: citrus zest, garlic, ginger, hard cheese, nutmeg.</p>
         <p class="worth"><span class="k">Worth it because</span> One tool for five small jobs. A mid-level upgrade that earns its place.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Microplane+Premium+Classic+Zester+Grater+black&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Microplane Premium Classic zester</a> <span class="own">I own this</span><br>Citrus, garlic, ginger, hard cheese, nutmeg.</li>
@@ -425,14 +633,24 @@
           <div><dt>How I choose</dt><dd>A mid-level upgrade that earns its place.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="whisks" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Whisks</h3>
+    </dialog>
+  </article>
+  <article class="card" id="whisks" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="whisks" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-whisk"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Whisks</span>
+      <span class="ln">Stainless, dishwasher-safe</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=NileHome+stainless+steel+whisk+set+3+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-whisks" aria-labelledby="t-whisks">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-whisk"/></svg></span>
+        <div class="sheet-t"><h3 id="t-whisks">Whisks</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Whisks with wooden or silicone handles that cannot go in the dishwasher.</p>
         <p class="worth"><span class="k">Worth it because</span> Stainless all the way through: dishwasher-safe, and no coating to chip.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=NileHome+stainless+steel+whisk+set+3+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">NileHome stainless whisk set, 8, 10 and 12 inch</a> <span class="own">I own this</span><br>Eggs, oats, yogurt, anything that clumps.</li>
@@ -442,14 +660,24 @@
           <div><dt>How I choose</dt><dd>Stainless all the way through, so they go in the dishwasher. No wooden or silicone-coated handles.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="pastry-brush" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Pastry brush</h3>
+    </dialog>
+  </article>
+  <article class="card" id="pastry-brush" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="pastry-brush" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-brush"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Pastry brush</span>
+      <span class="ln">Replaces a silicone brush</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=CREPUSCOLO+natural+bristle+pastry+brush+wood+2+piece&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-pastry-brush" aria-labelledby="t-pastry-brush">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-brush"/></svg></span>
+        <div class="sheet-t"><h3 id="t-pastry-brush">Pastry brush</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A plastic or silicone brush.</p>
         <p class="worth"><span class="k">Worth it because</span> Oil on a pan and egg on bread with natural bristles and nothing plastic in the path.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=CREPUSCOLO+natural+bristle+pastry+brush+wood+2+piece&amp;tag=danielbeltr0b-20" rel="sponsored noopener">CREPUSCOLO natural-bristle pastry brush, 2-piece</a> <span class="own">I own this</span><br>Oil on a pan, egg on bread.</li>
@@ -459,14 +687,24 @@
           <div><dt>How I choose</dt><dd>Natural bristle, no plastic.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="smash-press" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Smash press</h3>
+    </dialog>
+  </article>
+  <article class="card" id="smash-press" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="smash-press" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-press"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Smash press</span>
+      <span class="ln">Replaces uneven searing</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=The+Chef%27s+Press+Bruce+Hill+13+oz&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-smash-press" aria-labelledby="t-smash-press">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-press"/></svg></span>
+        <div class="sheet-t"><h3 id="t-smash-press">Smash press</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Uneven contact when searing sirloin, pork chops and burgers.</p>
         <p class="worth"><span class="k">Worth it because</span> It changes the result in four of my recipes. It is not a gadget.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=The+Chef%27s+Press+Bruce+Hill+13+oz&amp;tag=danielbeltr0b-20" rel="sponsored noopener">The Chef's Press by Bruce Hill, 13 oz</a> <span class="own">I own this</span><br>Changes the result on sirloin, pork chops and burgers. Not a gadget.</li>
@@ -476,14 +714,24 @@
           <div><dt>How I choose</dt><dd>Bought in person at a knife shop, not online, but it exists on Amazon too.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="salt" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Salt</h3>
+    </dialog>
+  </article>
+  <article class="card" id="salt" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="salt" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-salt"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Salt</span>
+      <span class="ln">Passed a heavy-metals lab test</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Diamond+Crystal+kosher+salt&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-salt" aria-labelledby="t-salt">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-salt"/></svg></span>
+        <div class="sheet-t"><h3 id="t-salt">Salt</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Salt with unknown testing behind it.</p>
         <p class="worth"><span class="k">Worth it because</span> It passed a lab test for heavy metals that I read, and flake salt crushes in a zip bag instead of a mill.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Diamond+Crystal+kosher+salt&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Diamond Crystal kosher salt</a> <span class="own">I own this</span><br>Passed the lab test for heavy metals I read.</li>
@@ -493,14 +741,24 @@
           <div><dt>How I choose</dt><dd>Salt goes in no mill: it corrodes steel mechanisms. Flake salt crushes in a zip bag.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="dish-soap" data-area="kitchen" data-own="own">
-      <div class="cat-a">
-        <h3>Dish soap</h3>
+    </dialog>
+  </article>
+  <article class="card" id="dish-soap" data-area="kitchen" data-own="own">
+    <button class="open" type="button" data-open="dish-soap" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pump"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Dish soap</span>
+      <span class="ln">Replaces scented dish soap</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=ATTITUDE+dish+soap+fragrance+free&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-dish-soap" aria-labelledby="t-dish-soap">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pump"/></svg></span>
+        <div class="sheet-t"><h3 id="t-dish-soap">Dish soap</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Scented dish soap.</p>
         <p class="worth"><span class="k">Worth it because</span> Fragrance-free soap and pods, so nothing perfumed is left on what you eat from.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=ATTITUDE+dish+soap+fragrance+free&amp;tag=danielbeltr0b-20" rel="sponsored noopener">ATTITUDE dish soap</a> <span class="own">I own this</span><br>Fragrance-free, with ECO-MAX pods for the dishwasher.</li>
@@ -510,20 +768,32 @@
           <div><dt>How I choose</dt><dd>Fragrance-free.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   <section class="group" id="water" data-area="water">
-    <h2>Water and coffee</h2>
-    <p class="measure">Everything I drink, and the water I wash in, passes through one of these. Filtered water first, then steel to hold it.</p>
+    <div class="sec-h"><h2>Water and coffee</h2><span class="gn">5</span></div>
+    <p class="gi">Everything I drink, and the water I wash in, passes through one of these. Filtered water first, then steel to hold it.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="water-filter" data-area="water" data-own="own">
-      <div class="cat-a">
-        <h3>Water filter</h3>
+    <div class="grid">
+  <article class="card" id="water-filter" data-area="water" data-own="own">
+    <button class="open" type="button" data-open="water-filter" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-filter"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Water filter</span>
+      <span class="ln">Replaces the pitcher filter I sold</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=AquaTru+Carafe+countertop+reverse+osmosis+water+filter&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-water-filter" aria-labelledby="t-water-filter">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-filter"/></svg></span>
+        <div class="sheet-t"><h3 id="t-water-filter">Water filter</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> The pitcher filter I sold: its replacement filters had to be bought again and again.</p>
         <p class="worth"><span class="k">Worth it because</span> Reverse-osmosis water with no plumbing, and it is the only water that goes in my bottles.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=AquaTru+Carafe+countertop+reverse+osmosis+water+filter&amp;tag=danielbeltr0b-20" rel="sponsored noopener">AquaTru Carafe reverse-osmosis filter</a> <span class="own">I own this</span><br>Countertop, no plumbing. The genuine replacement filters are the ongoing cost.</li>
@@ -534,14 +804,24 @@
           <div><dt>How I choose</dt><dd>Filter your water. My stainless bottles are filled with reverse-osmosis water only.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="kettle" data-area="water" data-own="own">
-      <div class="cat-a">
-        <h3>Kettle</h3>
+    </dialog>
+  </article>
+  <article class="card" id="kettle" data-area="water" data-own="own">
+    <button class="open" type="button" data-open="kettle" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-kettle"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Kettle</span>
+      <span class="ln">Replaces a plastic kettle</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=AMFOCUS+stainless+steel+whistling+tea+kettle+2L&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-kettle" aria-labelledby="t-kettle">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-kettle"/></svg></span>
+        <div class="sheet-t"><h3 id="t-kettle">Kettle</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A plastic electric kettle.</p>
         <p class="worth"><span class="k">Worth it because</span> Stainless and induction-rated, so nothing but steel touches the water.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=AMFOCUS+stainless+steel+whistling+tea+kettle+2L&amp;tag=danielbeltr0b-20" rel="sponsored noopener">AMFOCUS stovetop whistling kettle, stainless, 2 L</a> <span class="own">I own this</span><br>Folding heat-resistant handle, works on induction. Two litres is plenty for two people.</li>
@@ -551,14 +831,24 @@
           <div><dt>How I choose</dt><dd>Stainless, induction-rated, no plastic in the water path.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="french-press" data-area="water" data-own="own">
-      <div class="cat-a">
-        <h3>French press</h3>
+    </dialog>
+  </article>
+  <article class="card" id="french-press" data-area="water" data-own="own">
+    <button class="open" type="button" data-open="french-press" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-fpress"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">French press</span>
+      <span class="ln">Replaces a glass press that can crack</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=SterlingPro+stainless+steel+French+press+1L&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-french-press" aria-labelledby="t-french-press">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-fpress"/></svg></span>
+        <div class="sheet-t"><h3 id="t-french-press">French press</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A glass press that can crack.</p>
         <p class="worth"><span class="k">Worth it because</span> Stainless, so there is nothing to crack. Coffee only.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=SterlingPro+stainless+steel+French+press+1L&amp;tag=danielbeltr0b-20" rel="sponsored noopener">SterlingPro 1 L French press</a> <span class="own">I own this</span><br>Stainless; nothing to crack.</li>
@@ -569,14 +859,24 @@
           <div><dt>How I choose</dt><dd>Stainless. Coffee only.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="coffee-grinder" data-area="water" data-own="own">
-      <div class="cat-a">
-        <h3>Coffee grinder</h3>
+    </dialog>
+  </article>
+  <article class="card" id="coffee-grinder" data-area="water" data-own="own">
+    <button class="open" type="button" data-open="coffee-grinder" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-hgrinder"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Coffee grinder</span>
+      <span class="ln">Replaces an electric plastic grinder</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=VEVOK+CHEF+manual+coffee+burr+grinder&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-coffee-grinder" aria-labelledby="t-coffee-grinder">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-hgrinder"/></svg></span>
+        <div class="sheet-t"><h3 id="t-coffee-grinder">Coffee grinder</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> An electric grinder with plastic parts and a motor to die.</p>
         <p class="worth"><span class="k">Worth it because</span> Slower, but there is no plastic in the path and no motor to burn out.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=VEVOK+CHEF+manual+coffee+burr+grinder&amp;tag=danielbeltr0b-20" rel="sponsored noopener">VEVOK CHEF manual burr grinder</a> <span class="own">I own this</span><br>Hand burr grinder. Slower than electric, no plastic in the path, no motor to die.</li>
@@ -586,14 +886,24 @@
           <div><dt>How I choose</dt><dd>Coffee only; the spice grinder is for spices. I use settings 4 and 5 of its 6.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="shower-filter" data-area="water" data-own="own">
-      <div class="cat-a">
-        <h3>Shower filter</h3>
+    </dialog>
+  </article>
+  <article class="card" id="shower-filter" data-area="water" data-own="own">
+    <button class="open" type="button" data-open="shower-filter" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-shower"/></svg><span class="badges"><span class="bd is-own">I own this</span><span class="bd win">Tested winner</span></span></span>
+      <span class="nm">Shower filter</span>
+      <span class="ln">Takes chlorine out of shower water</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Weddell+Duo+shower+filter&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-shower-filter" aria-labelledby="t-shower-filter">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-shower"/></svg></span>
+        <div class="sheet-t"><h3 id="t-shower-filter">Shower filter</h3><span class="bd is-own">I own this</span><span class="bd win">Tested winner</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Chlorine in the shower water.</p>
         <p class="worth"><span class="k">Worth it because</span> One upkeep job, and the test shows it works on chlorine.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Weddell+Duo+shower+filter&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Weddell Duo shower filter</a> <span class="own">I own this</span><br>The cartridge schedule is the whole discipline.</li>
@@ -606,20 +916,32 @@
           <div><dt>How I choose</dt><dd>Genuine cartridge on a six-month schedule.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   <section class="group" id="training" data-area="training">
-    <h2>Training</h2>
-    <p class="measure">Little gear is needed to train. What is here survives a backpack commute and a gym floor.</p>
+    <div class="sec-h"><h2>Training</h2><span class="gn">7</span></div>
+    <p class="gi">Little gear is needed to train. What is here survives a backpack commute and a gym floor.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="water-bottle" data-area="training" data-own="both">
-      <div class="cat-a">
-        <h3>Water bottle</h3>
+    <div class="grid">
+  <article class="card" id="water-bottle" data-area="training" data-own="both">
+    <button class="open" type="button" data-open="water-bottle" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bottle"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Water bottle</span>
+      <span class="ln">Replaces plastic bottles</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=BlenderBottle+stainless+steel+1L&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-water-bottle" aria-labelledby="t-water-bottle">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bottle"/></svg></span>
+        <div class="sheet-t"><h3 id="t-water-bottle">Water bottle</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Plastic bottles, and bottles that leak in a bag.</p>
         <p class="worth"><span class="k">Worth it because</span> Stainless, and the lid has never leaked in my bag. I fill it with filtered water only.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=BlenderBottle+stainless+steel+1L&amp;tag=danielbeltr0b-20" rel="sponsored noopener">BlenderBottle stainless 1 L</a> <span class="own">I own this</span><br>I own two. The lid has never leaked in my bag.</li>
@@ -636,14 +958,24 @@
           <div><dt>How I choose</dt><dd>Stainless, and never a bottle that leaks in a bag. Filled with filtered water only.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="running-and-gym-shoes" data-area="training" data-own="list">
-      <div class="cat-a">
-        <h3>Running and gym shoes</h3>
+    </dialog>
+  </article>
+  <article class="card" id="running-and-gym-shoes" data-area="training" data-own="list">
+    <button class="open" type="button" data-open="running-and-gym-shoes" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-shoe"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Running and gym shoes</span>
+      <span class="ln">Replaces a pair that blisters me</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=New+Balance+Fresh+Foam+X+1080+v14+men+2E+wide&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-running-and-gym-shoes" aria-labelledby="t-running-and-gym-shoes">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-shoe"/></svg></span>
+        <div class="sheet-t"><h3 id="t-running-and-gym-shoes">Running and gym shoes</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A pair that gives me blisters beside the big toe.</p>
         <p class="worth"><span class="k">Worth it because</span> It comes in four widths, so I can get a wide fit, fitted in person.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=New+Balance+Fresh+Foam+X+1080+v14+men+2E+wide&amp;tag=danielbeltr0b-20" rel="sponsored noopener">New Balance 1080 v14, wide (2E)</a> <span class="notyet">On my list</span><br>My current pair gives me blisters beside the big toe, so this is next, fitted in person. Alternate: Asics Novablast 5, wide.</li>
@@ -655,14 +987,24 @@
           <div><dt>How I choose</dt><dd>Fit in person: a thumb's width past the longest toe, in running socks, in the afternoon, in your real width. A racing shoe is not a daily shoe.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="exercise-mat" data-area="training" data-own="list">
-      <div class="cat-a">
-        <h3>Exercise mat</h3>
+    </dialog>
+  </article>
+  <article class="card" id="exercise-mat" data-area="training" data-own="list">
+    <button class="open" type="button" data-open="exercise-mat" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mat"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Exercise mat</span>
+      <span class="ln">For floor work on a hard floor</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=exercise+mat+6mm&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-exercise-mat" aria-labelledby="t-exercise-mat">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mat"/></svg></span>
+        <div class="sheet-t"><h3 id="t-exercise-mat">Exercise mat</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Floor work on a hard floor.</p>
         <p class="worth"><span class="k">Worth it because</span> A 6 mm mat is enough. If the floor does not hurt, skip it.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=exercise+mat+6mm&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Exercise mat, 6 mm</a> <span class="notyet">On my list</span><br>For floor work on a hard floor.</li>
@@ -672,14 +1014,24 @@
           <div><dt>How I choose</dt><dd>Only if the floor hurts.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="self-massage" data-area="training" data-own="list">
-      <div class="cat-a">
-        <h3>Self-massage</h3>
+    </dialog>
+  </article>
+  <article class="card" id="self-massage" data-area="training" data-own="list">
+    <button class="open" type="button" data-open="self-massage" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-balls"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Self-massage</span>
+      <span class="ln">Replaces a massage gun</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=lacrosse+balls+2+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-self-massage" aria-labelledby="t-self-massage">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-balls"/></svg></span>
+        <div class="sheet-t"><h3 id="t-self-massage">Self-massage</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A massage gun and a foam roller.</p>
         <p class="worth"><span class="k">Worth it because</span> A lacrosse ball is cheap and fits in a bag.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=lacrosse+balls+2+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Lacrosse balls, 2-pack</a> <span class="notyet">On my list</span></li>
@@ -691,14 +1043,24 @@
           <div><dt>How I choose</dt><dd>A lacrosse ball replaces both the massage gun and the foam roller.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="sleep-and-activity-tracker" data-area="training" data-own="own">
-      <div class="cat-a">
-        <h3>Sleep and activity tracker</h3>
+    </dialog>
+  </article>
+  <article class="card" id="sleep-and-activity-tracker" data-area="training" data-own="own">
+    <button class="open" type="button" data-open="sleep-and-activity-tracker" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-tracker"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Sleep and activity tracker</span>
+      <span class="ln">Replaces a subscription wearable</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Fitbit+Air&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-sleep-and-activity-tracker" aria-labelledby="t-sleep-and-activity-tracker">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-tracker"/></svg></span>
+        <div class="sheet-t"><h3 id="t-sleep-and-activity-tracker">Sleep and activity tracker</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A subscription wearable.</p>
         <p class="worth"><span class="k">Worth it because</span> Wrist heart rate is good enough for Zone 2 and intervals, and the sleep data is the point.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Fitbit+Air&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Fitbit Air</a> <span class="own">I own this</span><br>No subscription. Wrist heart rate is good enough for Zone 2 and intervals. There are two in my house.</li>
@@ -709,14 +1071,24 @@
           <div><dt>How I choose</dt><dd>No subscriptions.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="body-composition-scale" data-area="training" data-own="own">
-      <div class="cat-a">
-        <h3>Body-composition scale</h3>
+    </dialog>
+  </article>
+  <article class="card" id="body-composition-scale" data-area="training" data-own="own">
+    <button class="open" type="button" data-open="body-composition-scale" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bscale"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Body-composition scale</span>
+      <span class="ln">Trend weight, not one morning</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=eufy+Smart+Scale+P2+Pro&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-body-composition-scale" aria-labelledby="t-body-composition-scale">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bscale"/></svg></span>
+        <div class="sheet-t"><h3 id="t-body-composition-scale">Body-composition scale</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Judging weight from one morning.</p>
         <p class="worth"><span class="k">Worth it because</span> It gives a trend weight every morning, synced to my phone. I read the weekly average.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=eufy+Smart+Scale+P2+Pro&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Eufy Smart Scale P2 Pro</a> <span class="own">I own this</span><br>Trend weight every morning, synced to my phone.</li>
@@ -726,14 +1098,24 @@
           <div><dt>How I choose</dt><dd>Good for the trend, off by 3 to 5 points in absolute terms. Read the weekly average, never one morning.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="socks" data-area="training" data-own="list">
-      <div class="cat-a">
-        <h3>Socks</h3>
+    </dialog>
+  </article>
+  <article class="card" id="socks" data-area="training" data-own="list">
+    <button class="open" type="button" data-open="socks" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-sock"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Socks</span>
+      <span class="ln">Replaces cotton socks</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Darn+Tough+merino+wool+socks+men&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-socks" aria-labelledby="t-socks">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-sock"/></svg></span>
+        <div class="sheet-t"><h3 id="t-socks">Socks</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Cotton socks, one dead pair at a time.</p>
         <p class="worth"><span class="k">Worth it because</span> A lifetime warranty means I buy these once.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Darn+Tough+merino+wool+socks+men&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Darn Tough merino socks</a> <span class="notyet">On my list</span><br>My socks and gym tees move to merino one at a time as the cotton ones die.</li>
@@ -744,20 +1126,32 @@
           <div><dt>How I choose</dt><dd>Buy once, with a lifetime warranty. Replace when the pair dies.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   <section class="group" id="sleep" data-area="sleep">
-    <h2>Sleep</h2>
-    <p class="measure">Sleep is my first health priority, so the bed comes first when the money exists. The rest is cheap: dark, quiet, dim.</p>
+    <div class="sec-h"><h2>Sleep</h2><span class="gn">6</span></div>
+    <p class="gi">Sleep is my first health priority, so the bed comes first when the money exists. The rest is cheap: dark, quiet, dim.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="mattress" data-area="sleep" data-own="list">
-      <div class="cat-a">
-        <h3>Mattress</h3>
+    <div class="grid">
+  <article class="card" id="mattress" data-area="sleep" data-own="list">
+    <button class="open" type="button" data-open="mattress" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mattress"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Mattress</span>
+      <span class="ln">Replaces my too-firm mattress</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Nectar+Classic+queen+mattress&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-mattress" aria-labelledby="t-mattress">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mattress"/></svg></span>
+        <div class="sheet-t"><h3 id="t-mattress">Mattress</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> My current mattress: bad and too firm.</p>
         <p class="worth"><span class="k">Worth it because</span> The bed is the biggest single health buy on my list, which is why it comes first when the money exists.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Nectar+Classic+queen+mattress&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Nectar Classic, queen</a> <span class="notyet">On my list</span><br>My current mattress is bad and too firm; this is the first thing the money goes to.</li>
@@ -767,14 +1161,24 @@
           <div><dt>How I choose</dt><dd>Medium-firm, long trial, long warranty. My source for this is one review family that earns affiliate fees, so weigh it as one source.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="bed-frame" data-area="sleep" data-own="list">
-      <div class="cat-a">
-        <h3>Bed frame</h3>
+    </dialog>
+  </article>
+  <article class="card" id="bed-frame" data-area="sleep" data-own="list">
+    <button class="open" type="button" data-open="bed-frame" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bedframe"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Bed frame</span>
+      <span class="ln">The base under the new mattress</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Allewie+upholstered+queen+platform+bed+frame&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-bed-frame" aria-labelledby="t-bed-frame">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-bedframe"/></svg></span>
+        <div class="sheet-t"><h3 id="t-bed-frame">Bed frame</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> The base under the new mattress.</p>
         <p class="worth"><span class="k">Worth it because</span> Wood slats no more than three inches apart and centre support are what a mattress needs underneath. I re-check the spacing before buying.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Allewie+upholstered+queen+platform+bed+frame&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Allewie upholstered queen platform bed frame</a> <span class="notyet">On my list</span><br>The pair for the mattress above. Re-check the slat spacing before buying.</li>
@@ -784,14 +1188,24 @@
           <div><dt>How I choose</dt><dd>Slatted, wood slats three inches apart or less, with centre support.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="pillow" data-area="sleep" data-own="own">
-      <div class="cat-a">
-        <h3>Pillow</h3>
+    </dialog>
+  </article>
+  <article class="card" id="pillow" data-area="sleep" data-own="own">
+    <button class="open" type="button" data-open="pillow" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pillow"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Pillow</span>
+      <span class="ln">Adjustable fill, fits your neck</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Silk+and+Snow+adjustable+pillow&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-pillow" aria-labelledby="t-pillow">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-pillow"/></svg></span>
+        <div class="sheet-t"><h3 id="t-pillow">Pillow</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A pillow that is too thick or too thin.</p>
         <p class="worth"><span class="k">Worth it because</span> You can take fill out until it fits your neck.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Silk+and+Snow+adjustable+pillow&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Silk &amp; Snow adjustable pillow</a> <span class="own">I own this</span><br>Adjustable, from the same review family as the mattress.</li>
@@ -801,14 +1215,24 @@
           <div><dt>How I choose</dt><dd>Adjustable fill, so you can take some out.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="night-lights" data-area="sleep" data-own="list">
-      <div class="cat-a">
-        <h3>Night lights</h3>
+    </dialog>
+  </article>
+  <article class="card" id="night-lights" data-area="sleep" data-own="list">
+    <button class="open" type="button" data-open="night-lights" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-nlight"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Night lights</span>
+      <span class="ln">Replaces the bright bathroom light</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=amber+night+light+plug+in+light+sensing+4+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-night-lights" aria-labelledby="t-night-lights">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-nlight"/></svg></span>
+        <div class="sheet-t"><h3 id="t-night-lights">Night lights</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Switching on the bright bathroom light at night.</p>
         <p class="worth"><span class="k">Worth it because</span> Warm, dim and light-sensing. Set the bedside bulbs to a red scene first, which is free.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=amber+night+light+plug+in+light+sensing+4+pack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Warm amber light-sensing night lights, 4-pack</a> <span class="notyet">On my list</span><br>For night bathroom trips.</li>
@@ -818,14 +1242,24 @@
           <div><dt>How I choose</dt><dd>Dim, warm, light-sensing. Set the bedside bulbs to a red scene first, which is free.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="blackout-curtains" data-area="sleep" data-own="list">
-      <div class="cat-a">
-        <h3>Blackout curtains</h3>
+    </dialog>
+  </article>
+  <article class="card" id="blackout-curtains" data-area="sleep" data-own="list">
+    <button class="open" type="button" data-open="blackout-curtains" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-curtains"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Blackout curtains</span>
+      <span class="ln">Blocks street light and early sun</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=blackout+curtains&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-blackout-curtains" aria-labelledby="t-blackout-curtains">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-curtains"/></svg></span>
+        <div class="sheet-t"><h3 id="t-blackout-curtains">Blackout curtains</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Street light and early sun in the room.</p>
         <p class="worth"><span class="k">Worth it because</span> Buy them with the new bed or the move, never early. An eye mask covers it until then.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=blackout+curtains&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Blackout curtains</a> <span class="notyet">On my list</span></li>
@@ -835,14 +1269,24 @@
           <div><dt>How I choose</dt><dd>Buy with the new bed or the move, never early. An eye mask covers it until then.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="earplugs" data-area="sleep" data-own="own">
-      <div class="cat-a">
-        <h3>Earplugs</h3>
+    </dialog>
+  </article>
+  <article class="card" id="earplugs" data-area="sleep" data-own="own">
+    <button class="open" type="button" data-open="earplugs" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-earplug"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Earplugs</span>
+      <span class="ln">Cuts noise at night and on shifts</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Loop+Experience+2+Plus+earplugs&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-earplugs" aria-labelledby="t-earplugs">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-earplug"/></svg></span>
+        <div class="sheet-t"><h3 id="t-earplugs">Earplugs</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Noise at night and on loud shifts.</p>
         <p class="worth"><span class="k">Worth it because</span> 17 dB of reduction, and one good pair, kept.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Loop+Experience+2+Plus+earplugs&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Loop Experience 2 Plus</a> <span class="own">I own this</span><br>17 dB of reduction plus the mute inserts for loud shifts.</li>
@@ -852,20 +1296,32 @@
           <div><dt>How I choose</dt><dd>One good pair, kept.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   <section class="group" id="home" data-area="home">
-    <h2>Home</h2>
-    <p class="measure">The things that keep the air, the floor and the clothes in order.</p>
+    <div class="sec-h"><h2>Home</h2><span class="gn">4</span></div>
+    <p class="gi">The things that keep the air, the floor and the clothes in order.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="air-purifier" data-area="home" data-own="own">
-      <div class="cat-a">
-        <h3>Air purifier</h3>
+    <div class="grid">
+  <article class="card" id="air-purifier" data-area="home" data-own="own">
+    <button class="open" type="button" data-open="air-purifier" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-purifier"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Air purifier</span>
+      <span class="ln">True HEPA for the main room</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=WINIX+5500-2+air+purifier&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-air-purifier" aria-labelledby="t-air-purifier">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-purifier"/></svg></span>
+        <div class="sheet-t"><h3 id="t-air-purifier">Air purifier</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Breathing whatever is in the room air.</p>
         <p class="worth"><span class="k">Worth it because</span> A true HEPA unit in the room I spend the most time in. Quiet on low, and the filters are easy to find.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=WINIX+5500-2+air+purifier&amp;tag=danielbeltr0b-20" rel="sponsored noopener">WINIX 5500-2</a> <span class="own">I own this</span><br>HEPA, quiet on low, filters are easy to find.</li>
@@ -875,14 +1331,24 @@
           <div><dt>How I choose</dt><dd>A true HEPA purifier for the room you spend the most time in.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="floor-cleaner" data-area="home" data-own="own">
-      <div class="cat-a">
-        <h3>Floor cleaner</h3>
+    </dialog>
+  </article>
+  <article class="card" id="floor-cleaner" data-area="home" data-own="own">
+    <button class="open" type="button" data-open="floor-cleaner" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mop"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Floor cleaner</span>
+      <span class="ln">Vacuums and mops in one pass</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Tineco+Floor+One+Stretch+S6&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-floor-cleaner" aria-labelledby="t-floor-cleaner">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-mop"/></svg></span>
+        <div class="sheet-t"><h3 id="t-floor-cleaner">Floor cleaner</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Sweeping and then mopping hard floors.</p>
         <p class="worth"><span class="k">Worth it because</span> One machine vacuums and mops. Rinse the dirty tank the same day.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Tineco+Floor+One+Stretch+S6&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Tineco Floor One Stretch S6</a> <span class="own">I own this</span><br>Wet-dry vacuum-mop. Rinse the dirty tank the same day.</li>
@@ -901,14 +1367,24 @@
           <div><dt>How I choose</dt><dd>Hard floors only; a regular vacuum stays for carpets and rugs.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="hygrometer" data-area="home" data-own="list">
-      <div class="cat-a">
-        <h3>Hygrometer</h3>
+    </dialog>
+  </article>
+  <article class="card" id="hygrometer" data-area="home" data-own="list">
+    <button class="open" type="button" data-open="hygrometer" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-gauge"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Hygrometer</span>
+      <span class="ln">Reads the humidity, no guessing</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Govee+hygrometer+thermometer&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-hygrometer" aria-labelledby="t-hygrometer">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-gauge"/></svg></span>
+        <div class="sheet-t"><h3 id="t-hygrometer">Hygrometer</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Guessing the humidity.</p>
         <p class="worth"><span class="k">Worth it because</span> A cheap reading first can save you buying the wrong fix.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Govee+hygrometer+thermometer&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Govee or ThermoPro hygrometer</a> <span class="notyet">On my list</span><br>Either brand; next on the list.</li>
@@ -918,14 +1394,24 @@
           <div><dt>How I choose</dt><dd>Know the humidity before you buy anything to fix it.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="clothes-drying-rack" data-area="home" data-own="list">
-      <div class="cat-a">
-        <h3>Clothes drying rack</h3>
+    </dialog>
+  </article>
+  <article class="card" id="clothes-drying-rack" data-area="home" data-own="list">
+    <button class="open" type="button" data-open="clothes-drying-rack" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-rack"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Clothes drying rack</span>
+      <span class="ln">Replaces the dryer for merino</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=collapsible+clothes+drying+rack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-clothes-drying-rack" aria-labelledby="t-clothes-drying-rack">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-rack"/></svg></span>
+        <div class="sheet-t"><h3 id="t-clothes-drying-rack">Clothes drying rack</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> The dryer, for wool and merino.</p>
         <p class="worth"><span class="k">Worth it because</span> Wool never goes in the dryer, and a rack lets the merino live.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=collapsible+clothes+drying+rack&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Collapsible clothes drying rack</a> <span class="notyet">On my list</span><br>Needed when the merino tees arrive.</li>
@@ -935,20 +1421,32 @@
           <div><dt>How I choose</dt><dd>Wool never goes in the dryer.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   <section class="group" id="care" data-area="care">
-    <h2>Body care</h2>
-    <p class="measure">Basics from a dermatologist, evidence over hype, nothing with a subscription.</p>
+    <div class="sec-h"><h2>Body care</h2><span class="gn">8</span></div>
+    <p class="gi">Basics from a dermatologist, evidence over hype, nothing with a subscription.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="sunscreen" data-area="care" data-own="both">
-      <div class="cat-a">
-        <h3>Sunscreen</h3>
+    <div class="grid">
+  <article class="card" id="sunscreen" data-area="care" data-own="both">
+    <button class="open" type="button" data-open="sunscreen" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-tube"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Sunscreen</span>
+      <span class="ln">Daily mineral zinc for the face</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Thinkbaby+SPF+50+mineral+sunscreen&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-sunscreen" aria-labelledby="t-sunscreen">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-tube"/></svg></span>
+        <div class="sheet-t"><h3 id="t-sunscreen">Sunscreen</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Daily UV on my face.</p>
         <p class="worth"><span class="k">Worth it because</span> Mineral zinc every morning. The tinted version also blocks visible light.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Thinkbaby+SPF+50+mineral+sunscreen&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Thinkbaby SPF 50+ mineral sunscreen</a> <span class="own">I own this</span><br>Mineral, the preference of the three sources I trust on skin.</li>
@@ -965,14 +1463,24 @@
           <div><dt>How I choose</dt><dd>Mineral, non-nano zinc. Tinted at the next bottle, because tinted mineral is the only type that also blocks visible light.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="toothpaste" data-area="care" data-own="list">
-      <div class="cat-a">
-        <h3>Toothpaste</h3>
+    </dialog>
+  </article>
+  <article class="card" id="toothpaste" data-area="care" data-own="list">
+    <button class="open" type="button" data-open="toothpaste" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-ttube"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Toothpaste</span>
+      <span class="ln">Replaces my current toothpaste</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Apagard+nano+hydroxyapatite+toothpaste&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-toothpaste" aria-labelledby="t-toothpaste">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-ttube"/></svg></span>
+        <div class="sheet-t"><h3 id="t-toothpaste">Toothpaste</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> My current toothpaste, at the next tube.</p>
         <p class="worth"><span class="k">Worth it because</span> A 2023 double-blind trial of 189 people over 18 months found nano-hydroxyapatite no worse than fluoride.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Apagard+nano+hydroxyapatite+toothpaste&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Apagard or Boka nano-hydroxyapatite toothpaste</a> <span class="notyet">On my list</span><br>The next tube.</li>
@@ -984,14 +1492,24 @@
           <div><dt>How I choose</dt><dd>Nano-hydroxyapatite at the next tube, from a brand that states its concentration. My own dental routine keeps fluoride as well.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="electric-toothbrush" data-area="care" data-own="own">
-      <div class="cat-a">
-        <h3>Electric toothbrush</h3>
+    </dialog>
+  </article>
+  <article class="card" id="electric-toothbrush" data-area="care" data-own="own">
+    <button class="open" type="button" data-open="electric-toothbrush" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-tbrush"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Electric toothbrush</span>
+      <span class="ln">Replaces a manual brush</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Philips+Sonicare+4100+electric+toothbrush&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-electric-toothbrush" aria-labelledby="t-electric-toothbrush">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-tbrush"/></svg></span>
+        <div class="sheet-t"><h3 id="t-electric-toothbrush">Electric toothbrush</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A manual brush.</p>
         <p class="worth"><span class="k">Worth it because</span> Any sonic brush does the job. The heads are the ongoing cost.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Philips+Sonicare+4100+electric+toothbrush&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Philips Sonicare 4100</a> <span class="own">I own this</span><br>Does the job; the heads are the ongoing cost.</li>
@@ -1002,14 +1520,24 @@
           <div><dt>How I choose</dt><dd>Any sonic brush.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="water-flosser" data-area="care" data-own="own">
-      <div class="cat-a">
-        <h3>Water flosser</h3>
+    </dialog>
+  </article>
+  <article class="card" id="water-flosser" data-area="care" data-own="own">
+    <button class="open" type="button" data-open="water-flosser" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-flosser"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Water flosser</span>
+      <span class="ln">Use it with floss, not instead</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Bitvae+water+flosser&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-water-flosser" aria-labelledby="t-water-flosser">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-flosser"/></svg></span>
+        <div class="sheet-t"><h3 id="t-water-flosser">Water flosser</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Floss alone.</p>
         <p class="worth"><span class="k">Worth it because</span> It is cheap, it works and it is easy to clean. Use it with silk floss, not instead of it.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Bitvae+water+flosser&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Bitvae water flosser</a> <span class="own">I own this</span><br>Cheap, works, easy to clean.</li>
@@ -1020,14 +1548,24 @@
           <div><dt>How I choose</dt><dd>With silk floss, not instead of it.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="cleanser-and-moisturizer" data-area="care" data-own="own">
-      <div class="cat-a">
-        <h3>Cleanser and moisturizer</h3>
+    </dialog>
+  </article>
+  <article class="card" id="cleanser-and-moisturizer" data-area="care" data-own="own">
+    <button class="open" type="button" data-open="cleanser-and-moisturizer" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-jar"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Cleanser and moisturizer</span>
+      <span class="ln">Replaces a long skincare routine</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=CeraVe+hydrating+cleanser+moisturizing+cream&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-cleanser-and-moisturizer" aria-labelledby="t-cleanser-and-moisturizer">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-jar"/></svg></span>
+        <div class="sheet-t"><h3 id="t-cleanser-and-moisturizer">Cleanser and moisturizer</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A long skincare routine.</p>
         <p class="worth"><span class="k">Worth it because</span> Basics from a dermatologist are enough.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=CeraVe+hydrating+cleanser+moisturizing+cream&amp;tag=danielbeltr0b-20" rel="sponsored noopener">CeraVe cleanser and moisturizer</a> <span class="own">I own this</span><br>Named by all three skin sources I trust.</li>
@@ -1038,14 +1576,24 @@
           <div><dt>How I choose</dt><dd>Basics from a dermatologist.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="vitamin-c-serum" data-area="care" data-own="own">
-      <div class="cat-a">
-        <h3>Vitamin C serum</h3>
+    </dialog>
+  </article>
+  <article class="card" id="vitamin-c-serum" data-area="care" data-own="own">
+    <button class="open" type="button" data-open="vitamin-c-serum" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-dropper"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Vitamin C serum</span>
+      <span class="ln">Replaces a drawer of serums</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=CeraVe+Skin+Renewing+Vitamin+C+serum&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-vitamin-c-serum" aria-labelledby="t-vitamin-c-serum">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-dropper"/></svg></span>
+        <div class="sheet-t"><h3 id="t-vitamin-c-serum">Vitamin C serum</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> A drawer of serums.</p>
         <p class="worth"><span class="k">Worth it because</span> One serum in the routine. It is skincare, not a supplement.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=CeraVe+Skin+Renewing+Vitamin+C+serum&amp;tag=danielbeltr0b-20" rel="sponsored noopener">CeraVe vitamin C serum</a> <span class="own">I own this</span><br>The bottle in my routine.</li>
@@ -1055,14 +1603,24 @@
           <div><dt>How I choose</dt><dd>Skincare, not a supplement.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="groomer" data-area="care" data-own="own">
-      <div class="cat-a">
-        <h3>Groomer</h3>
+    </dialog>
+  </article>
+  <article class="card" id="groomer" data-area="care" data-own="own">
+    <button class="open" type="button" data-open="groomer" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-trimmer"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Groomer</span>
+      <span class="ln">One trimmer for face, body, nose, ears</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Philips+Multigroom+7000&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-groomer" aria-labelledby="t-groomer">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-trimmer"/></svg></span>
+        <div class="sheet-t"><h3 id="t-groomer">Groomer</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Separate trimmers for face, body, nose and ears.</p>
         <p class="worth"><span class="k">Worth it because</span> One trimmer covers face and body, with the nose and ear trimmer included. A safety razor does the rest.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Philips+Multigroom+7000&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Philips Multigroom 7000</a> <span class="own">I own this</span><br>Named by four sources; mine has lasted.</li>
@@ -1072,14 +1630,24 @@
           <div><dt>How I choose</dt><dd>One trimmer covers face and body. No electric shaver needed; a safety razor does the rest.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="deodorant" data-area="care" data-own="own">
-      <div class="cat-a">
-        <h3>Deodorant</h3>
+    </dialog>
+  </article>
+  <article class="card" id="deodorant" data-area="care" data-own="own">
+    <button class="open" type="button" data-open="deodorant" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-stick"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Deodorant</span>
+      <span class="ln">Replaces aluminium deodorant</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Schmidt%27s+natural+deodorant+aluminum+free&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-deodorant" aria-labelledby="t-deodorant">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-stick"/></svg></span>
+        <div class="sheet-t"><h3 id="t-deodorant">Deodorant</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Aluminium deodorants.</p>
         <p class="worth"><span class="k">Worth it because</span> Aluminium-free and it works for me. I do not need the premium version.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Schmidt%27s+natural+deodorant+aluminum+free&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Schmidt's deodorant</a> <span class="own">I own this</span><br>Aluminium-free and it works for me.</li>
@@ -1089,20 +1657,32 @@
           <div><dt>How I choose</dt><dd>Aluminium-free. No premium upgrade.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   <section class="group" id="desk" data-area="desk">
-    <h2>Desk and writing</h2>
-    <p class="measure">The chair I sit in, and the one tool for the mind side: a notebook. Any decent one works.</p>
+    <div class="sec-h"><h2>Desk and writing</h2><span class="gn">2</span></div>
+    <p class="gi">The chair I sit in, and the one tool for the mind side: a notebook. Any decent one works.</p>
     <p class="disclose">As an Amazon Associate I earn from qualifying purchases. It costs you nothing extra.</p>
-    <div class="cat" id="office-chair" data-area="desk" data-own="own">
-      <div class="cat-a">
-        <h3>Office chair</h3>
+    <div class="grid">
+  <article class="card" id="office-chair" data-area="desk" data-own="own">
+    <button class="open" type="button" data-open="office-chair" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-chair"/></svg><span class="badges"><span class="bd is-own">I own this</span></span></span>
+      <span class="nm">Office chair</span>
+      <span class="ln">Replaces a chair that does not adjust</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=SIHOO+ergonomic+office+chair+black+mesh&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-office-chair" aria-labelledby="t-office-chair">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-chair"/></svg></span>
+        <div class="sheet-t"><h3 id="t-office-chair">Office chair</h3><span class="bd is-own">I own this</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> Sitting for hours in a chair that does not adjust.</p>
         <p class="worth"><span class="k">Worth it because</span> Mesh with an adjustable headrest and armrests, at the price knee. I checked, and nothing needed upgrading.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=SIHOO+ergonomic+office+chair+black+mesh&amp;tag=danielbeltr0b-20" rel="sponsored noopener">SIHOO ergonomic office chair, black</a> <span class="own">I own this</span><br>Solid mid-tier ergonomic chair.</li>
@@ -1112,14 +1692,24 @@
           <div><dt>How I choose</dt><dd>Mesh, adjustable headrest and armrests, at the price knee. No upgrade needed.</dd></div>
         </dl>
       </div>
-    </div>
-    <div class="cat" id="journal-notebook" data-area="desk" data-own="list">
-      <div class="cat-a">
-        <h3>Journal notebook</h3>
+    </dialog>
+  </article>
+  <article class="card" id="journal-notebook" data-area="desk" data-own="list">
+    <button class="open" type="button" data-open="journal-notebook" aria-haspopup="dialog">
+      <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-notebook"/></svg><span class="badges"><span class="bd">On my list</span></span></span>
+      <span class="nm">Journal notebook</span>
+      <span class="ln">A fixed place to write by hand</span>
+    </button>
+    <div class="card-f"><a class="price" href="https://www.amazon.ca/s?k=Leuchtturm1917+A5+dotted+notebook&amp;tag=danielbeltr0b-20" rel="sponsored noopener">See price <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <dialog class="sheet" id="d-journal-notebook" aria-labelledby="t-journal-notebook">
+      <div class="sheet-h">
+        <span class="tile"><svg class="ic" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#i-notebook"/></svg></span>
+        <div class="sheet-t"><h3 id="t-journal-notebook">Journal notebook</h3><span class="bd">On my list</span></div>
+        <button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="sheet-b">
         <p class="fix"><span class="k">Replaces</span> No fixed place to write by hand.</p>
         <p class="worth"><span class="k">Worth it because</span> Numbered pages let me find an entry again, which is the point.</p>
-      </div>
-      <div class="cat-b">
         <div class="picks">
           <ul class="pick">
             <li><span class="lab">Best value</span><a href="https://www.amazon.ca/s?k=Leuchtturm1917+A5+dotted+notebook&amp;tag=danielbeltr0b-20" rel="sponsored noopener">Leuchtturm1917 A5 dot-grid notebook</a> <span class="notyet">On my list</span><br>Numbered pages, which is the point.</li>
@@ -1129,26 +1719,52 @@
           <div><dt>How I choose</dt><dd>A5, dot grid, numbered pages if possible. I want two: one for the journal, one for books.</dd></div>
         </dl>
       </div>
+    </dialog>
+  </article>
     </div>
   </section>
 
   </div>
 
-  <section class="group measure" id="numbers">
-    <h2>How the numbers were worked out</h2>
-    <p class="measure">Only four cards carry a number. Each one is below with its working.</p>
-    <ol class="notes">
+  <details class="how" id="how">
+    <summary>How I pick</summary>
+    <div class="how-b">
+      <h3>Why this page exists</h3>
+      <p>What I own and why. Buy once, not over and over. Stainless, glass, cast iron and wood against food; never heat food in plastic. Evidence over hype. No subscriptions, no status items, one big appliance at a time.</p>
+      <p>Most &ldquo;must-have&rdquo; lists online sell you things you do not need. This page is the other way round: a short list of things that fix a real problem, that I use every week, and that are safe to put food and water through. Some I own. Some I have chosen but not bought yet. They are marked differently, so you know which reviews are mine and which are borrowed.</p>
+      <h3>The filter, in four lines</h3>
+      <ol class="filter-list">
+      <li><span><strong>Need.</strong> Nothing I own already does the job, and I will use it every week.</span></li>
+      <li><span><strong>Health.</strong> Nothing plastic or coated touches hot food, water, oil or coffee, when a glass, stainless, cast-iron or ceramic version exists at a fair price.</span></li>
+      <li><span><strong>Proof.</strong> A side-by-side tester picked it, it is sold in Canada, and the warranty works here without a subscription.</span></li>
+      <li><span><strong>Then four numbers.</strong> How long it lasts, the minutes a week it costs me, the dollars a year to run it, and last of all, how it looks.</span></li>
+    </ol>
+      <p>Fail one of the first three and it is not on this page, whatever the price. One honest limit: I wrote this filter after I had already bought a lot of this, so not every card has a tester behind it. The card says which.</p>
+      <h3>How to read a card</h3>
+      <ul>
+        <li>Tap a card. The sheet says what it replaces, why it is worth it, the pick, any other picks and who tested it.</li>
+        <li><strong>I own this</strong> and <strong>On my list</strong>: owned and in use, or chosen from the tests but not bought yet.</li>
+        <li><strong>Tested winner</strong>: the pick shown came first in the test named on its card. Few cards have it.</li>
+        <li><strong>Picks</strong>: the one I would buy comes first. Where my research names more than one pick, the others sit under <strong>Best</strong> (best performance at any price) and <strong>Cheapest that passes the filter</strong> (it still passes the health line).</li>
+        <li><strong>Tested by</strong>: someone compared it side by side with others. <strong>Named by</strong>: people recommend it but nobody tested it against the rest. No line: my own call.</li>
+        <li><strong>Numbers</strong>: minutes or money only when I have a real figure. If it is my estimate it says <span class="est">estimate</span> and the working is below. I would rather show nothing than make one up.</li>
+        <li><strong>Prices</strong>: none are typed here on purpose. See price opens the current one on Amazon.</li>
+      </ul>
+      <figure class="plate">
+    <img src="assets/plates/kits.webp" width="1264" height="848" loading="lazy" alt="Eight objects laid out on paper: a steel water bottle, a kitchen scale, a tongue scraper, a sleep mask, wired earbuds, a plain notebook, a folded resistance band and a steel clip.">
+    <figcaption>The cheapest things change the most. The scale is the single highest-leverage object in the kitchen.</figcaption>
+  </figure>
+      <h3>How the numbers were worked out</h3>
+      <p>Only four cards carry a number. Each one is below with its working.</p>
+      <ol class="notes">
       <li id="n1"><strong>Food processor, 30 to 40 minutes a week: an estimate, not a timed measurement.</strong> What it replaces for a house of three cooking in bulk twice a week: about 1.2 kg of onion and 2.4 kg of tomato diced for sofrito, 400 g of onion grated for köfte, a cabbage shredded for kraut, and oat flour and hummus that my old blender could not do. The 30 to 40 minutes is my estimate of the hand time for that list. I have not timed it with a clock. <a href="#r1" class="back-note" aria-label="Back to the card">Back to the card</a></li>
       <li id="n2"><strong>The pitcher I sold.</strong> I bought it on 3 March 2025 and ordered replacement filters on 7 May 2025, 28 August 2025 and 6 February 2026. That is three reorders in 11 months (my Amazon order history). I sold it because it was high maintenance. <a href="#r2" class="back-note" aria-label="Back to the card">Back to the card</a></li>
       <li id="n3"><strong>Filter schedule.</strong> The 6, 12 and 24 month figures are the typical ones Water Filter Guru gives for this machine. Check your own manual; the indicator lights decide in practice. <a href="#r3" class="back-note" aria-label="Back to the card">Back to the card</a></li>
       <li id="n4"><strong>Shower cartridge.</strong> Water Filter Guru gives 5 to 6 months, or about 8,000 gallons, per cartridge. 12 months ÷ 6 = 2 and 12 months ÷ 5 = 2.4, so two to two and a half a year. A busier shower wears one out sooner. <a href="#r4" class="back-note" aria-label="Back to the card">Back to the card</a></li>
       <li id="n5"><strong>Fitbit Air, no subscription.</strong> From The Quantified Scientist's full review, which asked Google: the core metrics are free, and Google Health Premium covers the Gemini-powered insights and coaching. <a href="#r5" class="back-note" aria-label="Back to the card">Back to the card</a></li>
     </ol>
-  </section>
-
-  <section class="group measure" id="not-here">
-    <h2>What is not here, and why</h2>
-    <ul>
+      <h3>What is not here, and why</h3>
+      <ul>
       <li>Supplements. Whey, creatine, glycine, collagen: a commission on a pill turns information into a sale. The research is on the <a href="men-18-40.html#nutrition">protocol page</a>; what to take is a conversation for you and your doctor.</li>
       <li>Vagus-nerve gadgets, red-light hair caps, grounding beds and EMF setups: no evidence worth your money.</li>
       <li>Subscription wearables and rings: the Fitbit does the job without a monthly fee.</li>
@@ -1156,7 +1772,8 @@
       <li>Knife sets and knife blocks, stand mixers, rice cookers, toaster ovens, massage guns, home-gym kit: wants, or things the items above already do.</li>
       <li>Bottles that leak in a bag.</li>
     </ul>
-  </section>
+    </div>
+  </details>
 </main>
 
 <footer class="site-foot">
