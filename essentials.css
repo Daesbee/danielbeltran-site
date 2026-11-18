@@ -94,7 +94,6 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 @media (min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
 @media (min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.rail li{flex-basis:calc((100% - 40px) / 5)}.rail{margin:0;padding:2px 0 6px;overflow:visible}}
 @media (min-width:1080px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media (min-width:620px){.ic{width:80px;height:80px}.sheet-h .ic{width:44px;height:44px}}
 
 /* product card: photo or icon tile, name, one line, price link */
 .card{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--card);border:1px solid var(--hair);border-radius:var(--r2);overflow:hidden;scroll-margin-top:64px}
@@ -106,6 +105,7 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 .ic{width:68px;height:68px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .i-a{stroke:var(--accent)}
 .i-f{fill:var(--accent);stroke:none}
+@media (min-width:620px){.tile .ic{width:80px;height:80px}}
 .badges{display:contents}
 .tile .bd{position:absolute;left:8px;top:8px}
 .tile .bd.win{top:auto;bottom:8px}
