@@ -1,65 +1,41 @@
-/* Essentials v8: search, room chips, job sub-sections, and the sheet each card opens.
-   Without JavaScript every card stays visible, its text shows under it, and the jump links work. */
+/* Essentials v10: core list, four folded categories, search that opens what matches, and the sheet each card opens.
+   Without JavaScript the categories still fold and unfold (details), every card shows its text under it, and the links work. */
 (function () {
   var list = document.getElementById('list');
-  var chipsWrap = document.querySelector('.chips');
-  if (!list || !chipsWrap) { return; }
+  var sheetsBox = document.getElementById('sheets');
+  if (!list || !sheetsBox) { return; }
 
+  var cats = [].slice.call(list.querySelectorAll('details.cat'));
+  var moreCats = [].slice.call(list.querySelectorAll('details.more-cat'));
   var cards = [].slice.call(list.querySelectorAll('.card'));
-  var groups = [].slice.call(list.querySelectorAll('.group[data-area]'));
-  var jobs = [].slice.call(list.querySelectorAll('.job'));
-  var chips = [].slice.call(chipsWrap.querySelectorAll('button'));
   var input = document.getElementById('q');
   var clearBtn = document.getElementById('qclear');
   var countEl = document.getElementById('count');
   var emptyEl = document.getElementById('empty');
   var resetBtn = document.getElementById('reset');
-  var bar = document.getElementById('chipbar');
-  var topEl = document.getElementById('nn');
+  var coreEl = document.getElementById('core');
+  var browseH = document.getElementById('browse-h');
+  var legend = document.getElementById('legend');
   var how = document.getElementById('how');
   var root = document.documentElement;
   var total = cards.length;
-  var state = { area: 'all', q: '' };
-  var areaLabel = {};
+  var state = { q: '' };
+  var searching = false;
+  var saved = null;
   var lastHash = '';
   var openDlg = null;
-  chips.forEach(function (c) { areaLabel[c.getAttribute('data-area')] = c.firstChild.textContent; });
+  var catName = {};
+  var ALIAS = { bathroom: 'health', train: 'health', bedroom: 'home' }; // links from the old five-room page
 
-  // one lowercase string per card (its text, its sheet and its area name), searched by every word typed
+  cats.forEach(function (c) { catName[c.id] = c.querySelector('.cat-n').textContent; });
+
+  // one lowercase string per card (its text, its sheet, its category and its job), searched by every word typed
   cards.forEach(function (c) {
-    c._t = (c.textContent + ' ' + (areaLabel[c.getAttribute('data-area')] || '')).toLowerCase().replace(/\s+/g, ' ');
+    c._t = (c.textContent + ' ' + (catName[c.getAttribute('data-area')] || '') + ' ' + (c.getAttribute('data-job') || '')).toLowerCase().replace(/\s+/g, ' ');
   });
 
-  function pressed(btns, attr, val) {
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute(attr) === val ? 'true' : 'false'); });
-  }
-
-  function apply(scroll) {
-    var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    var shown = 0;
-    cards.forEach(function (c) {
-      var ok = (state.area === 'all' || c.getAttribute('data-area') === state.area) &&
-        terms.every(function (t) { return c._t.indexOf(t) > -1; });
-      c.hidden = !ok;
-      if (ok) { shown++; }
-    });
-    groups.forEach(function (g) { g.hidden = !g.querySelector('.card:not([hidden])'); });
-    jobs.forEach(function (j) { j.hidden = !j.querySelector('.card:not([hidden])'); });
-    var filtered = state.area !== 'all' || terms.length > 0;
-    if (topEl) { topEl.hidden = filtered; }
-    var parts = [];
-    if (state.area !== 'all') { parts.push(areaLabel[state.area]); }
-    if (terms.length) { parts.push('“' + state.q.trim() + '”'); }
-    countEl.textContent = 'Showing ' + shown + ' of ' + total + (parts.length ? ' · ' + parts.join(' · ') : '');
-    emptyEl.hidden = shown > 0;
-    clearBtn.hidden = !state.q;
-    list.classList.toggle('searching', terms.length > 0);
-    if (scroll) {
-      var top = list.getBoundingClientRect().top;
-      var need = bar.offsetHeight + 8;
-      if (top < need) { window.scrollTo(0, window.pageYOffset + top - need); }
-    }
-  }
+  // the sheets live outside the folded categories, so they can open from anywhere
+  [].slice.call(document.querySelectorAll('dialog.sheet')).forEach(function (d) { sheetsBox.appendChild(d); });
 
   function setHash(h) {
     if (window.history && history.replaceState) {
@@ -67,11 +43,45 @@
     }
   }
 
-  function setArea(a, scroll) {
-    state.area = a;
-    pressed(chips, 'data-area', a);
-    setHash(a === 'all' ? '' : a);
-    apply(scroll);
+  function reveal(card) {
+    var cat = card.closest('details.cat');
+    var more = card.closest('details.more-cat');
+    if (cat) { cat.open = true; }
+    if (more) { more.open = true; }
+  }
+
+  function apply() {
+    var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    var was = searching;
+    searching = terms.length > 0;
+    if (searching && !was) {
+      saved = { cats: cats.map(function (c) { return c.open; }), more: moreCats.map(function (c) { return c.open; }) };
+    }
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = terms.every(function (t) { return c._t.indexOf(t) > -1; });
+      c.hidden = !ok;
+      if (ok) { shown++; }
+    });
+    cats.forEach(function (c) {
+      var any = !!c.querySelector('.card:not([hidden])');
+      c.hidden = !any;
+      if (searching) { c.open = any; }
+    });
+    moreCats.forEach(function (m) {
+      var any = !!m.querySelector('.card:not([hidden])');
+      m.hidden = !any;
+      if (searching) { m.open = any; }
+    });
+    if (!searching && was && saved) {
+      cats.forEach(function (c, i) { c.open = saved.cats[i]; });
+      moreCats.forEach(function (m, i) { m.open = saved.more[i]; });
+      saved = null;
+    }
+    [coreEl, browseH, legend].forEach(function (el) { if (el) { el.hidden = searching; } });
+    countEl.textContent = searching ? 'Showing ' + shown + ' of ' + total + ' · “' + state.q.trim() + '”' : '';
+    emptyEl.hidden = !searching || shown > 0;
+    clearBtn.hidden = !state.q;
   }
 
   // the sheet
@@ -93,7 +103,7 @@
     if (d === openDlg) { openDlg = null; }
     if (!document.querySelector('dialog.sheet[open]')) { root.classList.remove('sheet-open'); }
     var cur = (location.hash || '').slice(1);
-    if (cur && cur === d.id.slice(2)) { setHash(areaLabel[lastHash] ? lastHash : ''); }
+    if (cur && cur === d.id.slice(2)) { setHash(document.getElementById(lastHash) && lastHash !== cur ? lastHash : ''); }
   }
   [].slice.call(document.querySelectorAll('dialog.sheet')).forEach(function (d) {
     d.addEventListener('close', onClose);
@@ -122,41 +132,43 @@
     }
     if (a.classList.contains('back-note')) {
       var t = document.getElementById(id);
-      var card = t && t.closest('.card');
-      if (card) {
+      var dlg = t && t.closest('dialog.sheet');
+      if (dlg) {
         e.preventDefault();
         if (how) { how.open = true; }
-        openSheet(card.id);
+        openSheet(dlg.id.slice(2));
         t.scrollIntoView({ block: 'center' });
       }
     }
   });
 
-  chips.forEach(function (c) {
-    c.addEventListener('click', function () { setArea(c.getAttribute('data-area'), true); });
-  });
-  input.addEventListener('input', function () { state.q = input.value; apply(false); });
+  input.addEventListener('input', function () { state.q = input.value; apply(); });
   input.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { input.value = ''; state.q = ''; apply(false); }
+    if (e.key === 'Escape') { input.value = ''; state.q = ''; apply(); }
   });
-  clearBtn.addEventListener('click', function () { input.value = ''; state.q = ''; apply(false); input.focus(); });
-  resetBtn.addEventListener('click', function () {
-    input.value = ''; state.q = '';
-    setArea('all', true);
-  });
+  clearBtn.addEventListener('click', function () { input.value = ''; state.q = ''; apply(); input.focus(); });
+  resetBtn.addEventListener('click', function () { input.value = ''; state.q = ''; apply(); });
 
-  // a link such as essentials.html#bedroom opens that room; #coffee opens the room that holds the Coffee job and scrolls to it; #kitchen-scale-1-g opens that card's sheet
+  // links: essentials.html#kitchen opens that category; #coffee (a job) opens the category that holds it and scrolls to the first card;
+  // #bedroom and the other old room names open their new category; #kitchen-scale-1-g opens that card's sheet; #how opens the fold
+  apply();
   var h = (location.hash || '').slice(1);
-  var jobEl = h && document.getElementById(h);
-  if (jobEl && jobEl.classList && jobEl.classList.contains('job') && jobEl.closest('.group')) {
-    setArea(jobEl.closest('.group').getAttribute('data-area'), false);
-    setHash(h);
-    jobEl.scrollIntoView();
-  }
-  else if (h && areaLabel[h]) { setArea(h, false); }
-  else {
-    apply(false);
-    if (h && dlgFor(h)) { openSheet(h); }
-    else if (h === 'how' && how) { how.open = true; }
+  if (h) {
+    var target = ALIAS[h] || h;
+    var catEl = document.getElementById(target);
+    if (catEl && catEl.classList.contains('cat')) {
+      catEl.open = true;
+      setTimeout(function () { catEl.scrollIntoView(); }, 0);
+    } else if (target === 'how' && how) { how.open = true; }
+    else if (target === 'core' || target === 'legend') {
+      var el = document.getElementById(target); if (el) { if (el.tagName === 'DETAILS') { el.open = true; } el.scrollIntoView(); }
+    } else if (dlgFor(target)) {
+      var card = document.getElementById(target);
+      if (card) { reveal(card); }
+      openSheet(target);
+    } else {
+      var first = list.querySelector('.card[data-job="' + target + '"]');
+      if (first) { reveal(first); setTimeout(function () { first.scrollIntoView(); }, 0); }
+    }
   }
 })();
