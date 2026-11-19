@@ -287,3 +287,9 @@ html:not(.js) .open{pointer-events:none}
   .nm{padding-top:8px}
   .ln{padding-bottom:8px}
 }
+
+/* v9 (Thu 19 Nov): every card shows a Best pick and a Budget pick; the one-line tier note says when there is no second pick */
+.pick li+li{padding-top:.8rem;border-top:1px solid var(--hair)}
+.sheet .pick li+li>.lab{color:var(--accent)}
+.sheet .tier{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--hair);font-size:.875rem;line-height:1.4;color:var(--text2)}
+.sheet .tier .lab{display:inline;margin:0 .5em 0 0;color:var(--accent)}
