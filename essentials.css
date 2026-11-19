@@ -1,5 +1,5 @@
 /* The essentials, v3. Same paper, ink, type and cobalt as the clients' app (jarvis/coach/app.html), so everything he makes matches.
-   Cobalt #2B4ACB means one thing here too: the live thing (links, the owned mark, the open row). Scoped to body.ess; styles.css still carries the shared header and footer. */
+   Cobalt #2B4ACB means one thing here too: the live thing (links, the score bars, the open row). Scoped to body.ess; styles.css still carries the shared header and footer. */
 @font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/archivo-latin-wght.woff2) format("woff2")}
 
 body.ess{
@@ -51,12 +51,8 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 .sec-h{display:flex;align-items:baseline;gap:.6rem;margin:0 0 .2rem}
 .sec-h .gn{font-family:var(--head);font-weight:700;font-size:.9375rem;color:var(--mute)}
 .sub{font-size:.875rem;color:var(--mute);margin:0 0 .7rem;line-height:1.4}
-.rail{list-style:none;margin:0 calc(var(--gutter) * -1);padding:2px var(--gutter) 6px;scroll-padding-left:var(--gutter);display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;overscroll-behavior-x:contain}
-.rail::-webkit-scrollbar{display:none}
-.rail li{margin:0;flex:0 0 152px;scroll-snap-align:start}
-.rail .card{height:100%}
 
-/* tools: search, owned switch, area chips */
+/* tools: search, area chips */
 .tools{display:none;gap:10px;margin:1.6rem 0 0}
 .js .tools{display:grid}
 .search{position:relative}
@@ -66,10 +62,6 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 .search .ico{position:absolute;left:13px;top:14px;color:var(--mute);pointer-events:none}
 .search .clear{position:absolute;right:0;top:0;width:48px;height:48px;background:none;border:0;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .search .clear[hidden]{display:none}
-.seg{display:flex;border:1px solid var(--line);border-radius:var(--r1);overflow:hidden;background:var(--card)}
-.seg button{flex:1;min-height:44px;padding:0 8px;font:inherit;font-size:.9375rem;font-weight:700;color:var(--text);background:transparent;border:0;border-right:1px solid var(--hair);cursor:pointer;white-space:nowrap}
-.seg button:last-child{border-right:0}
-.seg button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
 .chipbar{display:none;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--hair);margin:.9rem calc(var(--gutter) * -1) 0;padding:8px 0}
 .js .chipbar{display:block}
 .chips{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:0 var(--gutter)}
@@ -92,7 +84,7 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 #list.searching .gi{display:none}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
-@media (min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.rail li{flex-basis:calc((100% - 40px) / 5)}.rail{margin:0;padding:2px 0 6px;overflow:visible}}
+@media (min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (min-width:1080px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
 /* product card: photo or icon tile, name, one line, price link */
@@ -110,16 +102,18 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 .tile .bd{position:absolute;left:8px;top:8px}
 .tile .bd.win{top:auto;bottom:8px}
 .bd{display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:var(--r1);font-size:.75rem;font-weight:700;line-height:1;white-space:nowrap;background:var(--card);color:var(--text2);border:1px solid var(--line)}
-.bd.is-own{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .bd.win{background:var(--text);color:var(--bg);border-color:var(--text)}
+.bd.nn{background:var(--accent);color:var(--on-accent);border-color:var(--accent);letter-spacing:.02em}
 .nm{display:block;text-wrap:balance;padding:10px 11px 0;font-family:var(--head);font-weight:800;font-size:.9375rem;line-height:1.2;letter-spacing:-.005em}
 .ln{display:block;padding:4px 11px 10px;font-size:.8125rem;line-height:1.35;color:var(--mute)}
-.card-f{display:flex;align-items:center;min-height:40px;padding:0 11px 2px;border-top:1px solid var(--hair)}
-.price{display:inline-flex;align-items:center;gap:5px;min-height:44px;font-size:.8125rem;font-weight:700;text-decoration:none;color:var(--accent)}
-.price svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.price:hover{text-decoration:underline}
-.rail .card-f{display:none}
-.rail .ln{padding-bottom:12px}
+.card-f{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--hair);margin-top:auto}
+.price{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:52px;padding:6px 11px;font-size:.8125rem;font-weight:700;text-decoration:none;color:var(--accent)}
+.price+.price{border-left:1px solid var(--hair)}
+.price .cc{font-size:.6875rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.price .pt{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.price svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.price:hover .pt{text-decoration:underline}
+.price:focus-visible{outline-offset:-3px}
 
 /* the sheet: everything the long cards used to say, one tap away */
 .sheet{border:0;padding:0;background:var(--card);color:var(--text);width:100%;max-width:100%;max-height:90vh;max-height:90dvh;margin:auto 0 0 0;border-radius:var(--r2) var(--r2) 0 0;overflow:hidden;font-size:.9375rem;line-height:1.5}
@@ -146,9 +140,6 @@ body.ess .nav-toggle{border-radius:var(--r1)}
 .sheet .lab{display:block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-top:.5rem}
 .sheet .pick li>.lab:first-child{margin-top:0}
 .sheet li>a{display:inline-flex;align-items:center;min-height:40px;font-weight:700}
-.sheet .own,.sheet .notyet{display:inline-block;font-size:.75rem;font-weight:700;border-radius:var(--r1);padding:.15em .5em;margin-left:.4em;white-space:nowrap;vertical-align:.1em}
-.sheet .own{background:var(--accent);color:var(--on-accent);border:0}
-.sheet .notyet{color:var(--text2);border:1px solid var(--line);font-weight:600}
 .more{margin:.4rem 0 0;border-top:1px solid var(--hair);padding-top:.2rem}
 .more>summary{display:flex;align-items:center;flex-wrap:wrap;gap:0 .6em;min-height:44px;cursor:pointer;font-weight:700;font-size:.9375rem;list-style:none;color:var(--accent)}
 .more>summary::-webkit-details-marker{display:none}
@@ -197,3 +188,46 @@ html:not(.js) .open{pointer-events:none}
 .notes{padding-left:1.4em}
 .notes li{scroll-margin-top:16px}
 .notes .back-note{font-weight:600;white-space:nowrap}
+
+/* The essential score (Wed 18 Nov, v6): ten slanted segments, like a game stat bar. Cobalt fills it; a full bar also gets the word. */
+.sc{display:flex;align-items:center;gap:9px;padding:0 11px 10px}
+.sbar{flex:1;min-width:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px;height:10px}
+.sbar i{display:block;border-radius:1.5px;background:transparent;box-shadow:inset 0 0 0 1px var(--line);transform:skewX(-16deg)}
+.sbar i.on{background:var(--accent);box-shadow:none}
+.sc .num{flex:none;font-family:var(--head);font-weight:800;font-size:.8125rem;line-height:1;color:var(--text);white-space:nowrap}
+.sc .num small{font-weight:700;color:var(--mute);font-size:.75rem}
+.open .sc{margin-top:auto;padding-top:2px}
+.card.nn{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.card.nn .sc .num{color:var(--accent)}
+.sheet .score{margin:0 0 .9rem;padding:11px 12px 12px;border:1px solid var(--hair);border-radius:var(--r1);background:var(--bg)}
+.sheet .score .sc{padding:0 0 .55rem}
+.sheet .score .sbar{height:13px;gap:3px}
+.sheet .score .num{font-size:1rem}
+.sheet .score .tier{display:block;font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:0 0 .15rem}
+.sheet .score.nn{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.sheet .score.nn .tier{color:var(--accent)}
+.sheet .score p{margin:0;font-size:.9375rem;line-height:1.45}
+
+/* legend at the top of the page */
+.legend{margin:1rem 0 0;padding:.85rem .9rem .5rem;border:1px solid var(--hair);border-radius:var(--r2);background:var(--card)}
+.legend h2{font-size:1.0625rem;margin:0 0 .15rem}
+.legend .sub{margin:0 0 .6rem}
+.legend ul{list-style:none;margin:0;padding:0}
+.legend li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:4px 12px;align-items:start;padding:.6rem 0;border-top:1px solid var(--hair);font-size:.875rem;line-height:1.4;color:var(--text2)}
+.legend .lbar{padding-top:.2rem}
+.legend .lbar .sbar{height:10px;margin-bottom:.35rem}
+.legend .lbar b{font-family:var(--head);font-weight:800;font-size:.8125rem;color:var(--text)}
+.legend .lbar b.nn{color:var(--accent)}
+.legend li strong{display:block;color:var(--text)}
+@media (max-width:359px){.legend li{grid-template-columns:1fr}}
+
+/* picks inside a sheet: name, then two price buttons */
+.pick li{margin:0 0 .85rem}
+.pick li:last-child{margin-bottom:0}
+.pn{font-weight:800;font-size:.9375rem;line-height:1.3}
+.sheet .more .pick li,.sheet .more li{margin:0 0 .75rem}
+.buy{display:flex;flex-wrap:wrap;gap:8px;margin:.35rem 0 .25rem}
+.buy a{display:inline-flex;align-items:center;gap:5px;min-height:40px;padding:0 12px;border:1px solid var(--accent);border-radius:var(--r1);font-size:.8125rem;font-weight:700;text-decoration:none;color:var(--accent);background:var(--card)}
+.buy a:hover{background:var(--card2)}
+.buy svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pnote{display:block;font-size:.875rem;line-height:1.4;color:var(--text2)}

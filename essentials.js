@@ -1,4 +1,4 @@
-/* Essentials v3: search, area chips, the owned / on-my-list switch, and the sheet each card opens.
+/* Essentials v6: search, area chips, and the sheet each card opens.
    Without JavaScript every card stays visible, its text shows under it, and the jump links work. */
 (function () {
   var list = document.getElementById('list');
@@ -8,18 +8,17 @@
   var cards = [].slice.call(list.querySelectorAll('.card'));
   var groups = [].slice.call(list.querySelectorAll('.group[data-area]'));
   var chips = [].slice.call(chipsWrap.querySelectorAll('button'));
-  var segBtns = [].slice.call(document.querySelectorAll('.seg button'));
   var input = document.getElementById('q');
   var clearBtn = document.getElementById('qclear');
   var countEl = document.getElementById('count');
   var emptyEl = document.getElementById('empty');
   var resetBtn = document.getElementById('reset');
   var bar = document.getElementById('chipbar');
-  var topEl = document.getElementById('top5');
+  var topEl = document.getElementById('nn');
   var how = document.getElementById('how');
   var root = document.documentElement;
   var total = cards.length;
-  var state = { area: 'all', own: 'all', q: '' };
+  var state = { area: 'all', q: '' };
   var areaLabel = {};
   var lastHash = '';
   var openDlg = null;
@@ -38,20 +37,16 @@
     var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     var shown = 0;
     cards.forEach(function (c) {
-      var own = c.getAttribute('data-own');
       var ok = (state.area === 'all' || c.getAttribute('data-area') === state.area) &&
-        (state.own === 'all' || own === state.own || own === 'both') &&
         terms.every(function (t) { return c._t.indexOf(t) > -1; });
       c.hidden = !ok;
       if (ok) { shown++; }
     });
     groups.forEach(function (g) { g.hidden = !g.querySelector('.card:not([hidden])'); });
-    var filtered = state.area !== 'all' || state.own !== 'all' || terms.length > 0;
+    var filtered = state.area !== 'all' || terms.length > 0;
     if (topEl) { topEl.hidden = filtered; }
     var parts = [];
     if (state.area !== 'all') { parts.push(areaLabel[state.area]); }
-    if (state.own === 'own') { parts.push('I own it'); }
-    if (state.own === 'list') { parts.push('on my list'); }
     if (terms.length) { parts.push('“' + state.q.trim() + '”'); }
     countEl.textContent = 'Showing ' + shown + ' of ' + total + (parts.length ? ' · ' + parts.join(' · ') : '');
     emptyEl.hidden = shown > 0;
@@ -138,21 +133,13 @@
   chips.forEach(function (c) {
     c.addEventListener('click', function () { setArea(c.getAttribute('data-area'), true); });
   });
-  segBtns.forEach(function (b) {
-    b.addEventListener('click', function () {
-      state.own = b.getAttribute('data-own');
-      pressed(segBtns, 'data-own', state.own);
-      apply(true);
-    });
-  });
   input.addEventListener('input', function () { state.q = input.value; apply(false); });
   input.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { input.value = ''; state.q = ''; apply(false); }
   });
   clearBtn.addEventListener('click', function () { input.value = ''; state.q = ''; apply(false); input.focus(); });
   resetBtn.addEventListener('click', function () {
-    input.value = ''; state.q = ''; state.own = 'all';
-    pressed(segBtns, 'data-own', 'all');
+    input.value = ''; state.q = '';
     setArea('all', true);
   });
 
