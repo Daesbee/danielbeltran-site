@@ -231,3 +231,37 @@ html:not(.js) .open{pointer-events:none}
 .buy a:hover{background:var(--card2)}
 .buy svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .pnote{display:block;font-size:.875rem;line-height:1.4;color:var(--text2)}
+
+/* v7 (Wed 18 Nov): refills sit inside their card, a folded "How to use it" on every sheet, the page grouped by job */
+.rf{display:flex;align-items:flex-start;gap:5px;padding:0 11px 8px;font-size:.75rem;line-height:1.3;font-weight:600;color:var(--text2)}
+.rf svg{flex:none;width:13px;height:13px;margin-top:1px;fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.open .rf+.sc{margin-top:0}
+.consumable{margin:.9rem 0 0;padding:.75rem 0 0;border-top:1px dashed var(--line)}
+.sheet .consumable .lab{display:inline-flex;align-items:center;min-height:22px;margin:0 0 .35rem;padding:0 8px;border:1px solid var(--accent);border-radius:var(--r1);font-size:.6875rem;font-weight:800;letter-spacing:.06em;color:var(--accent);background:var(--card)}
+.consumable .pn{display:block}
+.consumable .per{font-weight:500;font-size:.8125rem;color:var(--mute)}
+.consumable .rep{display:block;margin:.15rem 0 0;font-size:.875rem;line-height:1.4;color:var(--text)}
+.consumable .rep b{font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-right:.35em}
+.consumable .pnote a{font-weight:700}
+.affnote{margin:.8rem 0 0;font-size:.75rem;line-height:1.4;color:var(--mute)}
+.howto{margin:.9rem 0 0;border:1px solid var(--hair);border-radius:var(--r1);background:var(--card)}
+.howto>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 12px;cursor:pointer;list-style:none;font-family:var(--head);font-weight:800;font-size:1rem;color:var(--text)}
+.howto>summary::-webkit-details-marker{display:none}
+.howto>summary::after{content:"";flex:none;width:.5em;height:.5em;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);margin-right:.2em;transition:transform .15s}
+.howto[open]>summary::after{transform:rotate(-135deg)}
+.howto[open]>summary{border-bottom:1px solid var(--hair)}
+.sheet .howto ol{list-style:decimal;margin:0;padding:.7rem 12px 0 2.2em}
+.sheet .howto li{margin:0 0 .45rem;font-size:.9375rem;line-height:1.4;color:var(--text2);padding-left:.15em}
+.sheet .howto li::marker{font-weight:800;color:var(--accent)}
+.avoid{margin:.2rem 12px .6rem;padding:.55rem .7rem;border-left:4px solid var(--accent);background:var(--bg);border-radius:0 var(--r1) var(--r1) 0;font-size:.9375rem;line-height:1.4;color:var(--text)}
+.sheet .avoid{margin:.2rem 12px .6rem}
+.avoid .k{display:block;margin:0 0 .15rem}
+.hsrc{margin:0 12px .7rem;font-size:.8125rem;line-height:1.4;color:var(--mute)}
+.sheet .howto .hsrc{margin:0 12px .7rem}
+.hsrc a{font-weight:700}
+
+/* the two price buttons on a tile: the arrow was clipped at the right edge of a 2-column phone card */
+.price{padding:6px 8px 6px 11px;min-width:0}
+.price .pt{gap:3px}
+@media (max-width:420px){.price{font-size:.78125rem}.price .pt svg{display:none}}
+.consumable .crow+.crow{margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--hair)}
