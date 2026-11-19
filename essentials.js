@@ -1,4 +1,4 @@
-/* Essentials v6: search, area chips, and the sheet each card opens.
+/* Essentials v8: search, room chips, job sub-sections, and the sheet each card opens.
    Without JavaScript every card stays visible, its text shows under it, and the jump links work. */
 (function () {
   var list = document.getElementById('list');
@@ -7,6 +7,7 @@
 
   var cards = [].slice.call(list.querySelectorAll('.card'));
   var groups = [].slice.call(list.querySelectorAll('.group[data-area]'));
+  var jobs = [].slice.call(list.querySelectorAll('.job'));
   var chips = [].slice.call(chipsWrap.querySelectorAll('button'));
   var input = document.getElementById('q');
   var clearBtn = document.getElementById('qclear');
@@ -43,6 +44,7 @@
       if (ok) { shown++; }
     });
     groups.forEach(function (g) { g.hidden = !g.querySelector('.card:not([hidden])'); });
+    jobs.forEach(function (j) { j.hidden = !j.querySelector('.card:not([hidden])'); });
     var filtered = state.area !== 'all' || terms.length > 0;
     if (topEl) { topEl.hidden = filtered; }
     var parts = [];
@@ -143,9 +145,15 @@
     setArea('all', true);
   });
 
-  // a link such as essentials.html#sleep opens that area; #kitchen-scale-1-g opens that card's sheet
+  // a link such as essentials.html#bedroom opens that room; #coffee opens the room that holds the Coffee job and scrolls to it; #kitchen-scale-1-g opens that card's sheet
   var h = (location.hash || '').slice(1);
-  if (h && areaLabel[h]) { setArea(h, false); }
+  var jobEl = h && document.getElementById(h);
+  if (jobEl && jobEl.classList && jobEl.classList.contains('job') && jobEl.closest('.group')) {
+    setArea(jobEl.closest('.group').getAttribute('data-area'), false);
+    setHash(h);
+    jobEl.scrollIntoView();
+  }
+  else if (h && areaLabel[h]) { setArea(h, false); }
   else {
     apply(false);
     if (h && dlgFor(h)) { openSheet(h); }
