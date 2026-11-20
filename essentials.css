@@ -306,6 +306,7 @@ body.ess .browse-h{font-size:1.0625rem;margin:1.8rem 0 .6rem}
 .cat-s{display:block;font-size:.8125rem;line-height:1.35;color:var(--mute)}
 .cat-c{flex:none;font-family:var(--head);font-weight:700;font-size:.875rem;color:var(--mute)}
 .cat-b{padding:10px}
+.cat-rule{margin:0 0 .75rem;padding:.65rem .8rem;border:1px solid var(--hair);border-left:4px solid var(--accent);border-radius:var(--r1);background:var(--card);font-size:.875rem;line-height:1.45;color:var(--text2)}
 .more-cat{margin:10px 0 0;border-top:1px solid var(--hair);padding-top:2px}
 .more-cat>summary{display:flex;align-items:center;gap:.6em;min-height:48px;cursor:pointer;list-style:none;font-weight:700;font-size:.9375rem;color:var(--accent)}
 .more-cat>summary::-webkit-details-marker{display:none}
