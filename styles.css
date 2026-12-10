@@ -214,6 +214,7 @@ main.wrap>h1:first-child{margin-top:2.2rem}
 .about .story h2{font-size:1.6rem;margin:2.2em 0 .5em}
 .about .story h2:first-child{margin-top:0}
 .side{align-self:start}
+.photo-img{display:block;width:100%;height:auto;aspect-ratio:4 / 5;object-fit:cover;border:2px solid var(--fg);margin-bottom:1rem}
 .photo{aspect-ratio:4 / 5;display:grid;place-items:center;text-align:center;padding:1rem;border:2px dashed var(--fg);background:repeating-linear-gradient(135deg,transparent 0 8px,rgba(242,182,50,.3) 8px 16px);font:600 .95rem var(--display);font-stretch:100%;margin-bottom:1rem}
 .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0;margin:0;border-top:1px solid var(--rule);font-size:.95rem}
 .facts dt,.facts dd{margin:0;padding:.55rem 0;border-bottom:1px solid var(--rule)}
