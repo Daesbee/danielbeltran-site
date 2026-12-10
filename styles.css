@@ -285,24 +285,6 @@ main.wrap>h1:first-child{margin-top:2.2rem}
 .gaps{columns:2;column-gap:32px}
 @media (max-width:600px){.gaps{columns:1}}
 
-.group{margin-top:3.2rem}
-.group h2{margin-top:0}
-.disclose{font-size:.9rem;color:var(--fg-2);margin:.4rem 0 1.4rem}
-.cat{border-top:1px solid var(--rule);padding:1.1rem 0 1.3rem;display:grid;gap:8px 32px}
-.cat h3{margin:0;font-size:1.08rem}
-.cat .rule{font-size:.92rem;color:var(--fg-2);margin:0}
-.cat ul{list-style:none;padding:0;margin:0;display:grid;gap:2px}
-.cat li{margin:0;font-size:.97rem}
-.cat .lab{display:block;font-size:.875rem;color:var(--fg-2)}
-.cat a{font-weight:700}
-.cat li>a{display:inline-flex;align-items:center;min-height:44px}
-.own{font-size:.8rem;font-weight:700;color:var(--fg);border:1px solid var(--fg);border-radius:2px;padding:.15em .45em;margin-left:.4em;white-space:nowrap;vertical-align:.1em}
-.notyet{font-size:.8rem;font-weight:500;color:var(--fg-2);border:1px dashed var(--rule);border-radius:2px;padding:.15em .45em;margin-left:.4em;white-space:nowrap;vertical-align:.1em}
-@media (min-width:760px){
-  .cat{grid-template-columns:minmax(0,1.1fr) minmax(0,2fr)}
-  .cat h3,.cat .rule{grid-column:1}
-  .cat ul{grid-column:2;grid-row:1 / span 2}
-}
 .book-soon{max-width:var(--measure);margin:1.6rem 0;padding:.6em .9em;border:1px solid var(--rule);background:var(--bg-2)}
 .twocol{display:grid;gap:8px 40px}
 @media (min-width:760px){.twocol{grid-template-columns:1fr 1fr}}

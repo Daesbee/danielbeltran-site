@@ -1,0 +1,355 @@
+/* The essentials, v3. Same paper, ink, type and cobalt as the clients' app (jarvis/coach/app.html), so everything he makes matches.
+   Cobalt #2B4ACB means one thing here too: the live thing (links, the score bars, the open row). Scoped to body.ess; styles.css still carries the shared header and footer. */
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/archivo-latin-wght.woff2) format("woff2")}
+
+body.ess{
+  --bg:#F6F1E6;--bg-2:#EBE4D3;--card:#FCF9F2;--card2:#EBE4D3;--hair:#DCD4C1;--line:#857D6C;
+  --text:#1C1915;--text2:#3B372E;--mute:#665F50;
+  --fg:#1C1915;--fg-2:#665F50;--rule:#DCD4C1;--rule-strong:#857D6C;
+  --accent:#2B4ACB;--on-accent:#FFFFFF;--accent-ink:#FFFFFF;--mark:#2B4ACB;--plate:#FCF9F2;
+  --shade:rgba(28,25,21,.5);
+  --font:-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;
+  --head:"Archivo",-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI",Roboto,sans-serif;
+  --r1:8px;--r2:16px;
+  color-scheme:light;
+  font:400 16px/1.5 var(--font);
+}
+@media (prefers-color-scheme:dark){
+  body.ess{
+    --bg:#17140F;--bg-2:#2D2820;--card:#211D16;--card2:#2D2820;--hair:#3A342A;--line:#847C6B;
+    --text:#F2ECDD;--text2:#D8D0BD;--mute:#A89F8B;
+    --fg:#F2ECDD;--fg-2:#A89F8B;--rule:#3A342A;--rule-strong:#847C6B;
+    --accent:#93A8FF;--on-accent:#0E1738;--accent-ink:#0E1738;--mark:#93A8FF;--plate:#211D16;
+    --shade:rgba(8,6,3,.72);
+    color-scheme:dark;
+  }
+}
+body.ess h1,body.ess h2,body.ess h3{font-family:var(--head);font-weight:800}
+body.ess h1{font-size:clamp(2rem,1.5rem + 2.4vw,3rem);line-height:1.08;letter-spacing:-.02em;margin:1.4rem 0 .5rem}
+body.ess h2{font-size:1.375rem;line-height:1.2;letter-spacing:-.01em;margin:0}
+body.ess a{color:var(--accent)}
+body.ess :focus-visible{outline:2px solid var(--text);outline-offset:2px}
+body.ess .nav a,body.ess .brand,body.ess .site-foot .links a{color:var(--text)}
+body.ess .site-head{border-bottom-color:var(--hair)}
+body.ess .site-foot{border-top:1px solid var(--hair);margin-top:3rem}
+body.ess .site-foot .btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent);border-radius:var(--r1)}
+body.ess .btn{border-radius:var(--r1)}
+body.ess .nav-toggle{border-radius:var(--r1)}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* top of the page */
+.lede{font-size:1.0625rem;line-height:1.45;color:var(--text2);max-width:46ch;margin:0 0 1rem}
+.affil{max-width:none;margin:0 0 .6rem;padding:.65rem .8rem;border:1px solid var(--hair);border-left:4px solid var(--accent);border-radius:var(--r1);background:var(--card);font-size:.875rem;line-height:1.4;color:var(--text2)}
+.affil strong{font-weight:700;color:var(--text)}
+.notice{font-size:.8125rem;line-height:1.4;color:var(--mute);border:0;padding:0;margin:0 0 .4rem;max-width:none}
+.howlink{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:.9375rem;margin:.2rem 0 0;color:var(--accent)}
+.jump{font-size:.9375rem;color:var(--mute)}
+.js .jump{display:none}
+
+/* my 5 most used */
+.top{margin:1.4rem 0 0}
+.sec-h{display:flex;align-items:baseline;gap:.6rem;margin:0 0 .2rem}
+.sec-h .gn{font-family:var(--head);font-weight:700;font-size:.9375rem;color:var(--mute)}
+.sub{font-size:.875rem;color:var(--mute);margin:0 0 .7rem;line-height:1.4}
+
+/* tools: search, area chips */
+.tools{display:none;gap:10px;margin:1.6rem 0 0}
+.js .tools{display:grid}
+.search{position:relative}
+.search input{width:100%;min-height:48px;font:inherit;font-size:1rem;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:var(--r1);padding:0 48px 0 44px;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--mute);opacity:1}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.search .ico{position:absolute;left:13px;top:14px;color:var(--mute);pointer-events:none}
+.search .clear{position:absolute;right:0;top:0;width:48px;height:48px;background:none;border:0;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.search .clear[hidden]{display:none}
+.js .count{display:none;font-size:.875rem;color:var(--mute);margin:.7rem 0 0;min-height:1.4em}
+.js .count{display:block}
+.empty{margin:1.4rem 0;padding:.8em .95em;border:1px dashed var(--line);border-radius:var(--r1)}
+.empty[hidden]{display:none}
+.linkbtn{font:inherit;font-weight:700;color:var(--accent);background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:.16em;cursor:pointer}
+
+/* areas */
+.group{margin-top:2.2rem;scroll-margin-top:60px}
+#list>.group:first-child{margin-top:1.4rem}
+.group[hidden]{display:none}
+.gi{font-size:.875rem;line-height:1.4;color:var(--mute);margin:.2rem 0 .1rem;max-width:62ch}
+.disclose{font-size:.75rem;line-height:1.4;color:var(--mute);margin:0 0 .8rem}
+#list.searching .gi{display:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (min-width:620px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media (min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1080px){.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+/* product card: photo or icon tile, name, one line, price link */
+.card{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--card);border:1px solid var(--hair);border-radius:var(--r2);overflow:hidden;scroll-margin-top:64px}
+.card[hidden]{display:none}
+.open{display:flex;flex-direction:column;flex:1;width:100%;margin:0;padding:0;text-align:left;font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+.open:active .tile{filter:brightness(.96)}
+.tile{position:relative;display:grid;place-items:center;aspect-ratio:4/3;background:var(--card2);color:var(--text)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ic{width:68px;height:68px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.i-a{stroke:var(--accent)}
+.i-f{fill:var(--accent);stroke:none}
+@media (min-width:620px){.tile .ic{width:80px;height:80px}}
+.badges{display:contents}
+.tile .bd{position:absolute;left:8px;top:8px}
+.tile .bd.win{top:auto;bottom:8px}
+.bd{display:inline-flex;align-items:center;min-height:22px;padding:0 7px;border-radius:var(--r1);font-size:.75rem;font-weight:700;line-height:1;white-space:nowrap;background:var(--card);color:var(--text2);border:1px solid var(--line)}
+.bd.win{background:var(--text);color:var(--bg);border-color:var(--text)}
+.bd.nn{background:var(--accent);color:var(--on-accent);border-color:var(--accent);letter-spacing:.02em}
+.nm{display:block;text-wrap:balance;padding:10px 11px 0;font-family:var(--head);font-weight:800;font-size:.9375rem;line-height:1.2;letter-spacing:-.005em}
+.ln{display:block;padding:4px 11px 10px;font-size:.8125rem;line-height:1.35;color:var(--mute)}
+.card-f{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--hair);margin-top:auto}
+.price{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:52px;padding:6px 11px;font-size:.8125rem;font-weight:700;text-decoration:none;color:var(--accent)}
+.price+.price{border-left:1px solid var(--hair)}
+.price .cc{font-size:.6875rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
+.price .pt{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.price svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.price:hover .pt{text-decoration:underline}
+.price:focus-visible{outline-offset:-3px}
+
+/* the sheet: everything the long cards used to say, one tap away */
+.sheet{border:0;padding:0;background:var(--card);color:var(--text);width:100%;max-width:100%;max-height:90vh;max-height:90dvh;margin:auto 0 0 0;border-radius:var(--r2) var(--r2) 0 0;overflow:hidden;font-size:.9375rem;line-height:1.5}
+.sheet[open]{display:flex;flex-direction:column;animation:sheetup .2s ease-out}
+.sheet::backdrop{background:var(--shade)}
+@keyframes sheetup{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.sheet[open]{animation:none}}
+@media (min-width:700px){.sheet{max-width:600px;margin:auto;border-radius:var(--r2);max-height:86vh;max-height:86dvh}}
+.sheet-h{display:flex;align-items:center;gap:12px;padding:14px 8px 12px 16px;border-bottom:1px solid var(--hair);flex:none}
+.sheet-h .tile{flex:none;width:52px;height:52px;aspect-ratio:auto;border-radius:var(--r1);overflow:hidden}
+.sheet-h .ic{width:44px;height:44px}
+.sheet-t{flex:1;min-width:0}
+.sheet-t h3{margin:0;font-size:1.125rem;line-height:1.2;letter-spacing:-.01em}
+.sheet-t .bd{margin:4px 6px 0 0}
+.x{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:0;border-radius:var(--r1);color:var(--text);cursor:pointer}
+.x:hover{background:var(--card2)}
+.x svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.sheet-b{padding:14px 16px 24px;overflow-y:auto;overscroll-behavior:contain}
+.sheet-b p{margin:0 0 .55rem}
+.k{font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-right:.35em}
+.picks{margin:1rem 0 .4rem;padding:12px;background:var(--bg);border:1px solid var(--hair);border-radius:var(--r1)}
+.sheet ul{list-style:none;padding:0;margin:0}
+.sheet li{margin:0;font-size:.9375rem}
+.sheet .lab{display:block;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin-top:.5rem}
+.sheet .pick li>.lab:first-child{margin-top:0}
+.sheet li>a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.more{margin:.4rem 0 0;border-top:1px solid var(--hair);padding-top:.2rem}
+.more>summary{display:flex;align-items:center;flex-wrap:wrap;gap:0 .6em;min-height:44px;cursor:pointer;font-weight:700;font-size:.9375rem;list-style:none;color:var(--accent)}
+.more>summary::-webkit-details-marker{display:none}
+.more>summary::before{content:"";flex:none;width:.5em;height:.5em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin:0 .3em 0 .2em;transition:transform .15s}
+.more[open]>summary::before{transform:rotate(45deg)}
+.more>summary .t{font-weight:500;font-size:.8125rem;color:var(--mute)}
+.facts{margin:.9rem 0 0}
+/* the studies behind a pick (Wed 18 Nov): paper title links, source line, plain finding */
+.studies{margin:1rem 0 0;padding:12px;border:1px solid var(--hair);border-left:4px solid var(--accent);border-radius:var(--r1);background:var(--card)}
+.studies h4{margin:0 0 .5rem;font-size:.8125rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.studies ul{margin:0;padding:0;list-style:none}
+.studies li{margin:0 0 .7rem;font-size:.9375rem;line-height:1.4;color:var(--text2)}
+.studies li:last-child{margin-bottom:0}
+.studies li a{display:block;font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.studies .src{display:block;margin:.15rem 0 .2rem;font-size:.8125rem;color:var(--mute)}
+.studies .flag{margin:.7rem 0 0;font-size:.875rem;line-height:1.4;color:var(--text2)}
+.facts>div{margin:0 0 .6rem;font-size:.875rem;line-height:1.5}
+.facts dt{display:inline;font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:0 .35em 0 0}
+.facts dd{display:inline;margin:0}
+.facts dd+dd{display:block;margin-top:.25em}
+.fn{display:inline-flex;align-items:center;justify-content:flex-start;min-width:24px;min-height:24px;font-size:.8rem;font-weight:700;vertical-align:.2em;margin-left:.15em}
+.est{font-size:.75rem;font-weight:700;color:var(--text);border:1px dashed var(--line);border-radius:4px;padding:.1em .4em;margin-left:.25em;white-space:nowrap;vertical-align:.1em;text-transform:uppercase;letter-spacing:.04em}
+html.sheet-open{overflow:hidden}
+/* no JavaScript: the sheet text shows under its card */
+html:not(.js) .sheet{display:block;position:static;max-height:none;margin:0;border-radius:0;border-top:1px solid var(--hair)}
+html:not(.js) .sheet .x{display:none}
+html:not(.js) .card{grid-column:1 / -1}
+html:not(.js) .open{pointer-events:none}
+
+/* How I pick */
+.how{margin:2.4rem 0 0;border:1px solid var(--hair);border-radius:var(--r2);background:var(--card)}
+.how>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:0 16px;cursor:pointer;list-style:none;font-family:var(--head);font-weight:800;font-size:1.125rem}
+.how>summary::-webkit-details-marker{display:none}
+.how>summary::after{content:"";width:.55em;height:.55em;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);margin-right:.3em;transition:transform .15s}
+.how[open]>summary::after{transform:rotate(-135deg)}
+.how-b{padding:0 16px 18px;border-top:1px solid var(--hair);max-width:70ch}
+.how-b h3{font-size:1.0625rem;margin:1.4rem 0 .5rem;letter-spacing:-.005em}
+.how-b p,.how-b li{font-size:.9375rem;line-height:1.5}
+.how-b ul,.how-b ol{padding-left:1.2em;margin:0 0 .8rem}
+.how-b li{margin:0 0 .45rem}
+.how-b .plate{margin:1.2rem 0;border-radius:var(--r1);overflow:hidden;border:1px solid var(--hair)}
+.how-b .plate figcaption{font-size:.8125rem;background:var(--card);color:var(--mute);border-top:1px solid var(--hair)}
+.filter-list{list-style:none;padding:0!important;counter-reset:f}
+.filter-list li{counter-increment:f;display:grid;grid-template-columns:1.8rem minmax(0,1fr);padding:.55rem 0;border-bottom:1px solid var(--hair);margin:0}
+.filter-list li::before{content:counter(f);font-family:var(--head);font-weight:800;font-size:1.2rem;line-height:1.3;color:var(--accent)}
+.notes{padding-left:1.4em}
+.notes li{scroll-margin-top:16px}
+.notes .back-note{display:inline-flex;align-items:center;min-height:44px;font-weight:600;white-space:nowrap}
+
+/* The essential score (Wed 18 Nov, v6): ten slanted segments, like a game stat bar. Cobalt fills it; a full bar also gets the word. */
+.sc{display:flex;align-items:center;gap:9px;padding:0 11px 10px}
+.sbar{flex:1;min-width:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:2px;height:10px}
+.sbar i{display:block;border-radius:1.5px;background:transparent;box-shadow:inset 0 0 0 1px var(--line);transform:skewX(-16deg)}
+.sbar i.on{background:var(--accent);box-shadow:none}
+.sc .num{flex:none;font-family:var(--head);font-weight:800;font-size:.8125rem;line-height:1;color:var(--text);white-space:nowrap}
+.sc .num small{font-weight:700;color:var(--mute);font-size:.75rem}
+.open .sc{margin-top:auto;padding-top:2px}
+.card.nn{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.card.nn .sc .num{color:var(--accent)}
+.sheet .score{margin:0 0 .9rem;padding:11px 12px 12px;border:1px solid var(--hair);border-radius:var(--r1);background:var(--bg)}
+.sheet .score .sc{padding:0 0 .55rem}
+.sheet .score .sbar{height:13px;gap:3px}
+.sheet .score .num{font-size:1rem}
+.sheet .score .tier{display:block;font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:0 0 .15rem}
+.sheet .score.nn{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.sheet .score.nn .tier{color:var(--accent)}
+.sheet .score p{margin:0;font-size:.9375rem;line-height:1.45}
+
+/* legend at the top of the page */
+.legend{margin:1rem 0 0;padding:.85rem .9rem .5rem;border:1px solid var(--hair);border-radius:var(--r2);background:var(--card)}
+.legend h2{font-size:1.0625rem;margin:0 0 .15rem}
+.legend .sub{margin:0 0 .6rem}
+.legend ul{list-style:none;margin:0;padding:0}
+.legend li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:4px 12px;align-items:start;padding:.6rem 0;border-top:1px solid var(--hair);font-size:.875rem;line-height:1.4;color:var(--text2)}
+.legend .lbar{padding-top:.2rem}
+.legend .lbar .sbar{height:10px;margin-bottom:.35rem}
+.legend .lbar b{font-family:var(--head);font-weight:800;font-size:.8125rem;color:var(--text)}
+.legend .lbar b.nn{color:var(--accent)}
+.legend li strong{display:block;color:var(--text)}
+@media (max-width:359px){.legend li{grid-template-columns:1fr}}
+
+/* picks inside a sheet: name, then two price buttons */
+.pick li{margin:0 0 .85rem}
+.pick li:last-child{margin-bottom:0}
+.pn{font-weight:800;font-size:.9375rem;line-height:1.3}
+.sheet .more .pick li,.sheet .more li{margin:0 0 .75rem}
+.buy{display:flex;flex-wrap:wrap;gap:8px;margin:.35rem 0 .25rem}
+.buy a{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 12px;border:1px solid var(--accent);border-radius:var(--r1);font-size:.8125rem;font-weight:700;text-decoration:none;color:var(--accent);background:var(--card)}
+.buy a:hover{background:var(--card2)}
+.buy svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.pnote{display:block;font-size:.875rem;line-height:1.4;color:var(--text2)}
+
+/* v7 (Wed 18 Nov): refills sit inside their card, a folded "How to use it" on every sheet, the page grouped by job */
+.rf{display:flex;align-items:flex-start;gap:5px;padding:0 11px 8px;font-size:.75rem;line-height:1.3;font-weight:600;color:var(--text2)}
+.rf svg{flex:none;width:13px;height:13px;margin-top:1px;fill:none;stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.open .rf+.sc{margin-top:0}
+.consumable{margin:.9rem 0 0;padding:.75rem 0 0;border-top:1px dashed var(--line)}
+.sheet .consumable .lab{display:inline-flex;align-items:center;min-height:22px;margin:0 0 .35rem;padding:0 8px;border:1px solid var(--accent);border-radius:var(--r1);font-size:.6875rem;font-weight:800;letter-spacing:.06em;color:var(--accent);background:var(--card)}
+.consumable .pn{display:block}
+.consumable .per{font-weight:500;font-size:.8125rem;color:var(--mute)}
+.consumable .rep{display:block;margin:.15rem 0 0;font-size:.875rem;line-height:1.4;color:var(--text)}
+.consumable .rep b{font-size:.75rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin-right:.35em}
+.consumable .pnote a{font-weight:700}
+.affnote{margin:.8rem 0 0;font-size:.75rem;line-height:1.4;color:var(--mute)}
+.howto{margin:.9rem 0 0;border:1px solid var(--hair);border-radius:var(--r1);background:var(--card)}
+.howto>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:0 12px;cursor:pointer;list-style:none;font-family:var(--head);font-weight:800;font-size:1rem;color:var(--text)}
+.howto>summary::-webkit-details-marker{display:none}
+.howto>summary::after{content:"";flex:none;width:.5em;height:.5em;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);margin-right:.2em;transition:transform .15s}
+.howto[open]>summary::after{transform:rotate(-135deg)}
+.howto[open]>summary{border-bottom:1px solid var(--hair)}
+.sheet .howto ol{list-style:decimal;margin:0;padding:.7rem 12px 0 2.2em}
+.sheet .howto li{margin:0 0 .45rem;font-size:.9375rem;line-height:1.4;color:var(--text2);padding-left:.15em}
+.sheet .howto li::marker{font-weight:800;color:var(--accent)}
+.avoid{margin:.2rem 12px .6rem;padding:.55rem .7rem;border-left:4px solid var(--accent);background:var(--bg);border-radius:0 var(--r1) var(--r1) 0;font-size:.9375rem;line-height:1.4;color:var(--text)}
+.sheet .avoid{margin:.2rem 12px .6rem}
+.avoid .k{display:block;margin:0 0 .15rem}
+.hsrc{margin:0 12px .7rem;font-size:.8125rem;line-height:1.4;color:var(--mute)}
+.sheet .howto .hsrc{margin:0 12px .7rem}
+.hsrc a{font-weight:700}
+
+/* the two price buttons on a tile: the arrow was clipped at the right edge of a 2-column phone card */
+.price{padding:6px 8px 6px 11px;min-width:0}
+.price .pt{gap:3px}
+@media (max-width:420px){.price{font-size:.78125rem}.price .pt svg{display:none}}
+.consumable .crow+.crow{margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--hair)}
+
+/* v8 (Thu 19 Nov 2026): five rooms; the cooking jobs are compact sub-sections inside Kitchen, not full-width groups with their own big header.
+   His words: "rather than each one occupying so much space". Short job headings, no intro line per job, tighter spacing, shorter tiles on a phone. */
+.group{margin-top:1.5rem}
+#list>.group:first-child{margin-top:1.1rem}
+.sec-h{margin:0 0 .1rem}
+.gi{margin:.1rem 0 .3rem}
+.job{margin-top:.8rem;scroll-margin-top:60px}
+.job[hidden]{display:none}
+.job-h{display:flex;align-items:baseline;gap:.5rem;margin:0 0 .45rem;padding:0 0 .2rem;border-bottom:1px solid var(--hair)}
+.job-h h3{margin:0;font-size:.8125rem;line-height:1.2;letter-spacing:.06em;text-transform:uppercase;color:var(--text2)}
+.job-h .jn{font-size:.75rem;font-weight:700;color:var(--mute)}
+.rf.dsp{color:var(--text)}
+.rf.dsp svg{stroke:var(--text);stroke-width:2.2}
+.card .open .rf+.rf{padding-top:0}
+@media (max-width:619px){
+  .grid{gap:10px}
+  .tile{aspect-ratio:15/9;padding-top:10px}
+  .ic{width:50px;height:50px}
+  .nm{padding-top:8px}
+  .ln{padding-bottom:8px}
+}
+
+/* v9 (Thu 19 Nov): every card shows a Best pick and a Budget pick; the one-line tier note says when there is no second pick */
+.pick li+li{padding-top:.8rem;border-top:1px solid var(--hair)}
+.sheet .pick li+li>.lab{color:var(--accent)}
+.sheet .tier{margin:.85rem 0 0;padding-top:.7rem;border-top:1px solid var(--hair);font-size:.875rem;line-height:1.4;color:var(--text2)}
+.sheet .tier .lab{display:inline;margin:0 .5em 0 0;color:var(--accent)}
+
+/* v10 (Thu 19 Nov 2026): his words «so much things to scroll ... collapsible menus ... a fewer list of essentials». Core list open; four folded categories; rows not tiles; consumables with the math. */
+.core{margin:1.2rem 0 0}
+.core .sub{margin-bottom:.6rem}
+body.ess .browse-h{font-size:1.0625rem;margin:1.8rem 0 .6rem}
+#list{display:grid;gap:10px}
+.cat{border:1px solid var(--hair);border-radius:var(--r2);background:var(--card);overflow:hidden;scroll-margin-top:12px}
+.cat[hidden],.more-cat[hidden]{display:none}
+.cat>summary{display:flex;align-items:center;gap:12px;min-height:68px;padding:10px 14px 10px 10px;cursor:pointer;list-style:none}
+.cat>summary::-webkit-details-marker{display:none}
+.cat>summary::after{content:"";flex:none;width:.55em;height:.55em;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);margin:0 .2em 0 .1em;transition:transform .15s}
+.cat[open]>summary::after{transform:rotate(-135deg)}
+.cat[open]>summary{border-bottom:1px solid var(--hair)}
+.cat-ic{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:var(--r1);background:var(--card2);color:var(--text)}
+.cat-ic .ic{width:34px;height:34px}
+.cat-t{flex:1;min-width:0}
+.cat-n{display:block;font-family:var(--head);font-weight:800;font-size:1.0625rem;line-height:1.2;letter-spacing:-.005em}
+.cat-s{display:block;font-size:.8125rem;line-height:1.35;color:var(--mute)}
+.cat-c{flex:none;font-family:var(--head);font-weight:700;font-size:.875rem;color:var(--mute)}
+.cat-b{padding:10px}
+.cat-rule{margin:0 0 .75rem;padding:.65rem .8rem;border:1px solid var(--hair);border-left:4px solid var(--accent);border-radius:var(--r1);background:var(--card);font-size:.875rem;line-height:1.45;color:var(--text2)}
+.more-cat{margin:10px 0 0;border-top:1px solid var(--hair);padding-top:2px}
+.more-cat>summary{display:flex;align-items:center;gap:.6em;min-height:48px;cursor:pointer;list-style:none;font-weight:700;font-size:.9375rem;color:var(--accent)}
+.more-cat>summary::-webkit-details-marker{display:none}
+.more-cat>summary::before{content:"";flex:none;width:.5em;height:.5em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);margin:0 .3em 0 .2em;transition:transform .15s}
+.more-cat[open]>summary::before{transform:rotate(45deg)}
+.more-cat>summary .t{font-weight:500;font-size:.8125rem;color:var(--mute)}
+.more-cat>.grid{margin-top:4px}
+.rows{grid-template-columns:minmax(0,1fr);gap:8px}
+@media (min-width:760px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rows .card{border-radius:12px}
+.rows .open{flex-direction:row;align-items:center;gap:12px;padding:8px 12px 8px 8px;min-height:60px}
+.rows .tile{flex:none;width:48px;height:48px;aspect-ratio:auto;padding:0;border-radius:8px}
+.rows .ic{width:34px;height:34px}
+.rows .txt{flex:1;min-width:0;display:block}
+.rows .nm{padding:0;font-size:.9375rem}
+.rows .ln{padding:1px 0 0;font-size:.8125rem}
+.rows .sc{flex:none;flex-direction:column-reverse;align-items:flex-end;gap:4px;width:62px;padding:0;margin:0}
+.rows .sbar{flex:none;width:62px;height:7px}
+.rows .num{font-size:.8125rem}
+.js .rows .card-f{display:none}
+.rows .card.nn{box-shadow:none}
+/* the legend and the sheets container */
+.legend{padding:0;margin:1.4rem 0 0}
+.legend>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:0 14px;cursor:pointer;list-style:none;font-family:var(--head);font-weight:800;font-size:1rem}
+.legend>summary::-webkit-details-marker{display:none}
+.legend>summary::after{content:"";flex:none;width:.5em;height:.5em;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg);margin-right:.2em;transition:transform .15s}
+.legend[open]>summary::after{transform:rotate(-135deg)}
+.legend-b{padding:0 14px 8px;border-top:1px solid var(--hair)}
+.legend-b .sub{margin:.6rem 0}
+/* the pick he chose */
+.sheet .chosen{display:inline-flex;align-items:center;min-height:22px;margin-left:.5em;padding:0 8px;border-radius:var(--r1);background:var(--accent);color:var(--on-accent);font-size:.6875rem;font-weight:800;letter-spacing:.05em;vertical-align:middle}
+/* the math on a consumable */
+.math{margin:0 0 .9rem;padding:11px 12px 12px;border:1px solid var(--hair);border-left:4px solid var(--accent);border-radius:var(--r1);background:var(--card)}
+.math h4{margin:0 0 .5rem;font-size:.8125rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.math table{width:100%;border-collapse:collapse;font-size:.8125rem;line-height:1.35}
+.math th{text-align:left;font-weight:800;font-size:.6875rem;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);padding:0 0 5px}
+.math th:last-child,.math td:last-child{text-align:right;white-space:nowrap;padding-left:10px;vertical-align:top}
+.math td{padding:8px 0;border-top:1px solid var(--hair);vertical-align:top;color:var(--text2)}
+.math .wk{display:block;margin-top:2px;font-size:.75rem;color:var(--mute)}
+.math td:last-child{font-family:var(--head);font-weight:800;font-size:.9375rem;color:var(--text)}
+.math tr.win td{color:var(--text);font-weight:700}
+.math tr.win td:last-child{color:var(--accent)}
+.math tr.fail td,.math tr.memb td{color:var(--mute)}
+.math tr.fail td:last-child{text-decoration:line-through;text-decoration-thickness:1px}
+.math .mnote{margin:.6rem 0 0;font-size:.8125rem;line-height:1.4;color:var(--text2)}
+@media (max-width:359px){.rows .sc{width:52px}.rows .sbar{width:52px}}
